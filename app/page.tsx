@@ -34,11 +34,11 @@ export default function Home() {
         <Container className="grid gap-12 lg:grid-cols-[1.3fr_1fr] lg:items-end">
           <FadeUp>
             <Kicker>Who we are</Kicker>
-            <h2 className="text-[34px] font-bold leading-[1.04] sm:text-[52px]">Branding doesn't end with a logo. It lives through <span className="text-gradient">every customer touchpoint</span>.</h2>
+            <h2 className="text-[clamp(28px,8.6vw,34px)] font-bold leading-[1.04] sm:text-[52px]">Branding doesn't end with a logo. It lives through <span className="text-gradient">every customer touchpoint</span>.</h2>
           </FadeUp>
           <FadeUp delay={0.15}>
             <p className="text-[17px] leading-relaxed text-mute">Founded by seasoned industry veterans with decades of collective experience in brand strategy, retail design, visual merchandising, OOH, events and exhibitions, AMS helps brands reconnect with their customers, with complete transparency and integrity.</p>
-            <Link href="/about/" className="group mt-6 inline-flex items-center gap-2 font-semibold text-sun">More about us <span className="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span></Link>
+            <Link href="/about/" className="group mt-4 inline-flex min-h-11 items-center gap-2 font-semibold text-sun">More about us <span className="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span></Link>
           </FadeUp>
         </Container>
         <Container>
@@ -63,7 +63,7 @@ export default function Home() {
           <FadeUp className="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div>
               <Kicker>What we do</Kicker>
-              <h2 className="max-w-2xl text-[34px] font-bold leading-[1.04] sm:text-[52px]">Ten services. One team. Every touchpoint.</h2>
+              <h2 className="max-w-2xl text-[clamp(28px,8.6vw,34px)] font-bold leading-[1.04] sm:text-[52px]">Ten services. One team. Every touchpoint.</h2>
             </div>
             <Button href="/services/" variant="ghost">Explore services</Button>
           </FadeUp>
@@ -78,7 +78,7 @@ export default function Home() {
         <Container className="relative">
           <FadeUp className="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
             <Kicker>Selected work</Kicker>
-            <h2 className="text-[34px] font-bold leading-[1.04] sm:text-[56px]">Work that makes brands <span className="text-gradient">impossible to ignore.</span></h2>
+            <h2 className="text-[clamp(28px,8.6vw,34px)] font-bold leading-[1.04] sm:text-[56px]">Work that makes brands <span className="text-gradient">impossible to ignore.</span></h2>
             <p className="mx-auto mt-5 max-w-xl text-[17px] leading-relaxed text-mute">From retail spaces to large-scale brand activations, explore how we bring brands to life through creative execution.</p>
           </FadeUp>
           <WorkGallery />
@@ -93,13 +93,13 @@ export default function Home() {
         <Container>
           <FadeUp>
             <Kicker>How we work</Kicker>
-            <h2 className="max-w-3xl text-[34px] font-bold leading-[1.04] sm:text-[52px]">From brief to geo-tagged proof, in six steps.</h2>
+            <h2 className="max-w-3xl text-[clamp(28px,8.6vw,34px)] font-bold leading-[1.04] sm:text-[52px]">From brief to geo-tagged proof, in six steps.</h2>
           </FadeUp>
           <Stagger as="ol" className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {process.map((p, i) => (
               <StaggerItem as="li" key={p.t} className="group relative overflow-hidden rounded-[24px] border border-line bg-off p-7 transition-[border-color,box-shadow,transform] duration-500 hover:-translate-y-1 hover:border-violet/50 hover:shadow-[0_24px_50px_-30px_rgba(118,88,232,.6)]">
                 <span className="pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full bg-lavender/0 blur-2xl transition-colors duration-500 group-hover:bg-lavender/30" aria-hidden="true" />
-                <span className="relative font-display text-[60px] font-extrabold leading-none text-soft transition-colors duration-500 group-hover:text-violet" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+                <span className="relative font-display text-[48px] font-extrabold leading-none text-soft sm:text-[60px] transition-colors duration-500 group-hover:text-violet" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
                 <h3 className="relative mt-5 text-[21px] font-bold">{p.t}</h3>
                 <p className="relative mt-2 text-[15px] leading-relaxed text-mute">{p.d}</p>
               </StaggerItem>
@@ -115,10 +115,10 @@ export default function Home() {
           <img src={img("wall-painting-13")} alt="" aria-hidden="true" loading="lazy" className="h-full w-full object-cover opacity-40" />
         </Parallax>
         <div className="absolute inset-0 bg-gradient-to-r from-night via-night/85 to-night/20" aria-hidden="true" />
-        <Container className="relative py-28 sm:py-40">
+        <Container className="relative py-20 sm:py-40">
           <FadeUp className="max-w-2xl">
             <Kicker>The wall painting specialist</Kicker>
-            <h2 className="text-[38px] font-extrabold leading-[1.02] sm:text-[64px]">When science <span className="text-gradient">fuses with art.</span></h2>
+            <h2 className="text-[clamp(32px,10vw,38px)] font-extrabold leading-[1.02] sm:text-[64px]">When science <span className="text-gradient">fuses with art.</span></h2>
             <p className="mt-6 text-[17px] leading-relaxed text-mute">Stencils for accurate reproduction, strict colour combinations, exact wall sizes, geo-tags and a robust tracker: we brought process to one of India's oldest forms of advertising.</p>
             <div className="mt-8"><Button href="/services/#wall-painting">Explore wall painting</Button></div>
           </FadeUp>
@@ -130,7 +130,7 @@ export default function Home() {
         <Container className="grid gap-12 lg:grid-cols-[1fr_1.4fr]">
           <FadeUp>
             <Kicker>FAQ</Kicker>
-            <h2 className="text-[34px] font-bold leading-[1.04] sm:text-[52px]">Questions brands ask us.</h2>
+            <h2 className="text-[clamp(28px,8.6vw,34px)] font-bold leading-[1.04] sm:text-[52px]">Questions brands ask us.</h2>
             <p className="mt-5 text-mute">Something else on your mind? <Link href="/contact/" className="font-semibold text-sun hover:underline">Ask us directly.</Link></p>
           </FadeUp>
           <FadeUp delay={0.1}><Faq /></FadeUp>

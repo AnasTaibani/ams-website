@@ -124,7 +124,7 @@ export default function ContactForm() {
   const a11y = (k: keyof Fields) => ({ "aria-invalid": !!(errors[k] && touched[k]), "aria-describedby": errors[k] && touched[k] ? `e-${k}` : undefined });
 
   return (
-    <div className="relative rounded-[28px] border border-white/10 bg-panel/80 p-6 shadow-2xl shadow-black/40 backdrop-blur sm:p-9">
+    <div className="relative rounded-[24px] border border-white/10 bg-panel/80 p-5 shadow-2xl shadow-black/40 backdrop-blur sm:rounded-[28px] sm:p-9">
       <AnimatePresence mode="wait" initial={false}>
         {state === "sent" ? (
           <motion.div key="sent" role="status" initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.5, ease }} className="flex min-h-[420px] flex-col items-start justify-center">
@@ -165,7 +165,7 @@ export default function ContactForm() {
             <div className="mt-5">
               <label htmlFor="f-service" className="text-sm font-semibold">What do you need?</label>
               <select id="f-service" name="service" value={f.service} onChange={set("service")} className={field("service")}>
-                <option value="">Select a service (optional)</option>
+                <option value="">Select a service</option>
                 {services.map((s) => <option key={s.id}>{s.title}</option>)}
                 <option>Something else</option>
               </select>

@@ -50,7 +50,7 @@ function Tile({ p, onOpen, size = "sm", priority = false }: { p: Photo; onOpen: 
       <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy/90 via-indigo/25 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100" />
       <span className="pointer-events-none absolute inset-x-0 bottom-0 flex translate-y-3 items-end justify-between gap-3 p-4 opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100">
         <span>
-          <span className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-lavender">{catLabel(p.cat)}</span>
+          <span className="block text-[12px] font-semibold uppercase tracking-[0.16em] text-lavender">{catLabel(p.cat)}</span>
           <span className="mt-1 block text-sm font-medium leading-snug text-white">{captionFor(p)}</span>
         </span>
         <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-lavender text-navy"><Maximize2 size={15} /></span>
@@ -142,7 +142,7 @@ function Lightbox({ list, index, setIndex, onClose }: { list: Photo[]; index: nu
       <div className="px-4 pb-4 pt-4 sm:px-8">
         <AnimatePresence mode="wait">
           <motion.div key={p.src} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.3 }} className="mx-auto max-w-3xl text-center">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-sun">{catLabel(p.cat)}</p>
+            <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-sun">{catLabel(p.cat)}</p>
             <p className="mt-1 text-[15px] text-ink sm:text-base">{captionFor(p)}</p>
           </motion.div>
         </AnimatePresence>
@@ -180,7 +180,7 @@ export default function Portfolio() {
     <>
       <div id="portfolio-top" className="on-light sticky top-16 z-30 -mx-4 border-b border-line bg-white/90 px-4 backdrop-blur-xl sm:-mx-6 sm:px-6">
         <LayoutGroup>
-          <div role="group" aria-label="Filter by category" className="no-bar mx-auto flex max-w-[1240px] gap-1 overflow-x-auto py-3">
+          <div role="group" aria-label="Filter by category" className="no-bar mx-auto flex max-w-[1240px] gap-1 overflow-x-auto py-3 [mask-image:linear-gradient(to_right,#000_85%,transparent)] lg:[mask-image:none]">
             {chips.map((c) => {
               const on = cat === c.key;
               return (

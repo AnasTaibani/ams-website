@@ -38,7 +38,7 @@ export default function About() {
         <Container className="grid gap-12 md:grid-cols-[1fr_1.2fr]">
           <FadeUp>
             <Kicker>Who we are</Kicker>
-            <h2 className="text-[34px] font-bold leading-[1.04] sm:text-[48px]">Helping brands <span className="text-gradient">reconnect</span> with their customers.</h2>
+            <h2 className="text-[clamp(28px,8.6vw,34px)] font-bold leading-[1.04] sm:text-[48px]">Helping brands <span className="text-gradient">reconnect</span> with their customers.</h2>
           </FadeUp>
           <FadeUp delay={0.1} className="space-y-5 text-[18px] leading-relaxed text-mute">
             <p>We set out to help brands reconnect with their customers in a rapidly changing retail landscape. We believe branding doesn't end with a logo: it lives and breathes through every customer touchpoint, from the shop facade and the counter to the wall on the highway.</p>
@@ -51,7 +51,7 @@ export default function About() {
         <Container>
           <FadeUp>
             <Kicker>What sets us apart</Kicker>
-            <h2 className="max-w-3xl text-[34px] font-bold leading-[1.04] sm:text-[48px]">State-of-the-art execution, from concept to installation.</h2>
+            <h2 className="max-w-3xl text-[clamp(28px,8.6vw,34px)] font-bold leading-[1.04] sm:text-[48px]">State-of-the-art execution, from concept to installation.</h2>
           </FadeUp>
           <Stagger className="mt-12 grid gap-4 md:grid-cols-3">
             {apart.map(({ icon: Icon, t, d }) => (
@@ -75,7 +75,7 @@ export default function About() {
           </div>
           <FadeUp>
             <Kicker>The wall painting specialist</Kicker>
-            <h2 className="text-[34px] font-bold leading-[1.04] sm:text-[48px]">When science <span className="text-gradient">fuses with art.</span></h2>
+            <h2 className="text-[clamp(28px,8.6vw,34px)] font-bold leading-[1.04] sm:text-[48px]">When science <span className="text-gradient">fuses with art.</span></h2>
             <p className="mt-5 text-[17px] leading-relaxed text-mute">Wall painting is one of the oldest, most economical and most effective forms of visual communication, with lakhs of square feet painted across India every year. Yet the trade is largely unorganised: unskilled labour, inconsistent artwork and no audit. We brought process to it.</p>
             <Stagger as="ul" className="mt-7 space-y-3 text-[16px]" gap={0.07}>
               {weAre.map((x) => (

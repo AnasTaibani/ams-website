@@ -204,7 +204,7 @@ export default function CircularGallery({ items, autoRotateSpeed = 7, scrollFact
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={it.imageSm ?? it.image} srcSet={it.imageSm ? `${it.imageSm} 720w, ${it.image} 1600w` : undefined} sizes="300px" alt={it.text} width={it.width} height={it.height} loading={priority && (i < 2 || i > n - 2) ? "eager" : "lazy"} draggable={false} className="h-full w-full object-cover" />
               <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy via-navy/80 to-transparent px-5 pb-5 pt-14">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-lavender">{it.label}</p>
+                <p className="text-[12px] font-semibold uppercase tracking-[0.16em] text-lavender">{it.label}</p>
                 <p className="mt-1 line-clamp-2 text-[14px] font-medium leading-snug text-white">{it.text}</p>
               </figcaption>
             </figure>
@@ -232,7 +232,7 @@ export default function CircularGallery({ items, autoRotateSpeed = 7, scrollFact
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={it.imageSm ?? it.image} alt={it.text} width={it.width} height={it.height} loading={priority && i === 0 ? "eager" : "lazy"} fetchPriority={priority && i === 0 ? "high" : "auto"} className="h-full w-full object-cover" />
             <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy via-navy/80 to-transparent px-5 pb-5 pt-14">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-lavender">{it.label}</p>
+              <p className="text-[12px] font-semibold uppercase tracking-[0.16em] text-lavender">{it.label}</p>
               <p className="mt-1 text-[14px] font-medium leading-snug text-white">{it.text}</p>
             </div>
           </li>

@@ -23,10 +23,10 @@ export default function Services() {
       />
 
       <nav aria-label="Services" className="on-light sticky top-16 z-30 mt-3 border-b border-line bg-white/90 backdrop-blur-xl">
-        <Container className="no-bar flex gap-2 overflow-x-auto py-3">
-          {services.map((s, i) => (
-            <a key={s.id} href={`#${s.id}`} className="shrink-0 rounded-full border border-line px-4 py-2 text-sm font-medium text-mute transition hover:border-violet hover:bg-soft hover:text-violet">
-              <span className="mr-1.5 text-mute">{String(i + 1).padStart(2, "0")}</span>{s.title}
+        <Container className="no-bar flex gap-2 overflow-x-auto py-3 [mask-image:linear-gradient(to_right,#000_85%,transparent)] lg:[mask-image:none]">
+          {services.map((s) => (
+            <a key={s.id} href={`#${s.id}`} className="inline-flex min-h-11 shrink-0 items-center rounded-full border border-line px-4 text-sm font-medium text-mute transition hover:border-violet hover:bg-soft hover:text-violet">
+              {s.title}
             </a>
           ))}
         </Container>

@@ -17,17 +17,27 @@ export default function Header() {
   const current = nav.find((n) => active(n.href))?.href ?? null;
 
   useEffect(() => {
-    const on = () => setScrolled(window.scrollY > 24);
+    // Ignore scroll changes while the menu has the page locked, so the header height doesn't jump.
+    const on = () => { if (document.body.style.position !== "fixed") setScrolled(window.scrollY > 24); };
     on();
     window.addEventListener("scroll", on, { passive: true });
     return () => window.removeEventListener("scroll", on);
   }, []);
   useEffect(() => { setOpen(false); }, [path]);
+  // Lock page scroll while the menu is open (position:fixed also works on iOS Safari), restore position on close.
   useEffect(() => {
-    document.body.style.overflow = open ? "hidden" : "";
+    if (!open) return;
+    const y = window.scrollY;
+    const b = document.body.style;
+    const prev = { position: b.position, top: b.top, width: b.width, overflow: b.overflow };
+    Object.assign(b, { position: "fixed", top: `-${y}px`, width: "100%", overflow: "hidden" });
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    return () => {
+      Object.assign(b, prev);
+      window.scrollTo({ top: y, behavior: "instant" as ScrollBehavior });
+      window.removeEventListener("keydown", onKey);
+    };
   }, [open]);
 
   return (
@@ -66,7 +76,7 @@ export default function Header() {
 
         <button
           type="button"
-          className="relative z-10 ml-auto inline-flex h-11 w-11 items-center justify-center rounded-full border border-line sm:ml-0 lg:hidden"
+          className={`relative z-10 ml-auto inline-flex h-11 w-11 items-center justify-center rounded-full transition-colors duration-300 sm:ml-0 lg:hidden ${open ? "bg-soft text-indigo" : "border border-line text-ink"}`}
           aria-expanded={open}
           aria-controls="mobile-nav"
           aria-label={open ? "Close menu" : "Open menu"}
@@ -85,26 +95,48 @@ export default function Header() {
           <motion.nav
             id="mobile-nav"
             aria-label="Mobile"
-            initial={{ clipPath: "inset(0 0 100% 0)" }}
-            animate={{ clipPath: "inset(0 0 0% 0)" }}
-            exit={{ clipPath: "inset(0 0 100% 0)" }}
-            transition={{ duration: 0.55, ease }}
-            className="fixed inset-x-0 bottom-0 top-0 -z-0 flex flex-col bg-white px-6 pb-10 pt-28 lg:hidden"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0, transition: { duration: 0.25, ease } }}
+            transition={{ duration: 0.35, ease }}
+            className="fixed inset-x-0 top-0 -z-0 flex h-[100dvh] flex-col overflow-y-auto overscroll-contain bg-white lg:hidden"
           >
-            <motion.ul initial="h" animate="s" variants={{ h: {}, s: { transition: { staggerChildren: 0.06, delayChildren: 0.15 } } }} className="space-y-1">
-              {nav.map((n, i) => (
-                <motion.li key={n.href} variants={{ h: { opacity: 0, y: 24 }, s: { opacity: 1, y: 0, transition: { duration: 0.5, ease } } }}>
-                  <Link href={n.href} onClick={() => setOpen(false)} aria-current={active(n.href) ? "page" : undefined} className={`flex items-baseline gap-4 py-2.5 font-display text-[34px] font-bold ${active(n.href) ? "text-violet" : "text-ink"}`}>
-                    <span className="text-sm font-semibold text-mute">0{i + 1}</span>
-                    {n.label}
-                  </Link>
-                </motion.li>
-              ))}
-            </motion.ul>
-            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1, transition: { delay: 0.5 } }} className="mt-auto space-y-3">
-              <Link href="/contact/" onClick={() => setOpen(false)} className="flex items-center justify-center gap-2 rounded-full bg-violet py-4 font-semibold text-white">Get a quote <ArrowUpRight size={18} /></Link>
-              <a href={company.phoneHref} className="flex items-center justify-center gap-2 rounded-full border border-line py-4 font-semibold"><Phone size={17} /> {company.phone}</a>
-            </motion.div>
+            {/* soft lavender wash so the panel isn't flat white */}
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-soft/70 to-transparent" aria-hidden="true" />
+            <div className="relative flex min-h-full flex-col px-5 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-[88px] sm:px-6">
+              <motion.ul
+                initial="h"
+                animate="s"
+                exit="h"
+                variants={{ h: { transition: { staggerChildren: 0.03, staggerDirection: -1 } }, s: { transition: { staggerChildren: 0.05, delayChildren: 0.08 } } }}
+                className="mt-2"
+              >
+                {nav.map((n) => {
+                  const on = active(n.href);
+                  return (
+                    <motion.li key={n.href} variants={{ h: { opacity: 0, y: 14 }, s: { opacity: 1, y: 0, transition: { duration: 0.45, ease } } }} className="border-b border-line/70 last:border-b-0">
+                      <Link
+                        href={n.href}
+                        onClick={() => setOpen(false)}
+                        aria-current={on ? "page" : undefined}
+                        className={`group flex min-h-[60px] items-center justify-between gap-4 py-2 text-[clamp(26px,8vw,34px)] font-bold leading-none tracking-[-0.035em] transition-colors ${on ? "text-violet" : "text-ink active:text-violet"}`}
+                      >
+                        <span className="flex items-center gap-3">
+                          {n.label}
+                          {on && <span className="h-1.5 w-1.5 rounded-full bg-violet" aria-hidden="true" />}
+                        </span>
+                        <ArrowUpRight size={20} strokeWidth={2} className={`shrink-0 transition-all duration-300 ${on ? "text-violet" : "text-mute/60 group-hover:text-violet"}`} aria-hidden="true" />
+                      </Link>
+                    </motion.li>
+                  );
+                })}
+              </motion.ul>
+              <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0, transition: { delay: 0.3, duration: 0.45, ease } }} exit={{ opacity: 0 }} className="mt-auto space-y-3 pt-10">
+                <Link href="/contact/" onClick={() => setOpen(false)} className="flex h-14 w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-violet to-[#9a68ee] text-[16px] font-semibold text-white shadow-[0_14px_30px_-14px_rgba(118,88,232,.9)]">Get a quote <ArrowUpRight size={18} /></Link>
+                <a href={company.phoneHref} className="flex h-14 w-full items-center justify-center gap-2 rounded-full border border-line bg-white text-[16px] font-semibold text-ink"><Phone size={17} /> {company.phone}</a>
+                <p className="pt-2 text-center text-[13px] text-mute">{company.email}</p>
+              </motion.div>
+            </div>
           </motion.nav>
         )}
       </AnimatePresence>
