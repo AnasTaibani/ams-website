@@ -103,7 +103,7 @@ export default function Header() {
           >
             {/* soft lavender wash so the panel isn't flat white */}
             <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-soft/70 to-transparent" aria-hidden="true" />
-            <div className="relative flex min-h-full flex-col px-5 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-[88px] sm:px-6">
+            <div className="relative flex min-h-full flex-col px-5 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-[84px] sm:px-6">
               <motion.ul
                 initial="h"
                 animate="s"
@@ -119,21 +119,21 @@ export default function Header() {
                         href={n.href}
                         onClick={() => setOpen(false)}
                         aria-current={on ? "page" : undefined}
-                        className={`group flex min-h-[60px] items-center justify-between gap-4 py-2 text-[clamp(26px,8vw,34px)] font-bold leading-none tracking-[-0.035em] transition-colors ${on ? "text-violet" : "text-ink active:text-violet"}`}
+                        className={`group flex min-h-[54px] items-center justify-between gap-4 py-2 text-[21px] font-semibold leading-none tracking-[-0.02em] transition-colors ${on ? "text-violet" : "text-ink active:text-violet"}`}
                       >
                         <span className="flex items-center gap-3">
                           {n.label}
                           {on && <span className="h-1.5 w-1.5 rounded-full bg-violet" aria-hidden="true" />}
                         </span>
-                        <ArrowUpRight size={20} strokeWidth={2} className={`shrink-0 transition-all duration-300 ${on ? "text-violet" : "text-mute/60 group-hover:text-violet"}`} aria-hidden="true" />
+                        <ArrowUpRight size={17} strokeWidth={2} className={`shrink-0 transition-all duration-300 ${on ? "text-violet" : "text-mute/60 group-hover:text-violet"}`} aria-hidden="true" />
                       </Link>
                     </motion.li>
                   );
                 })}
               </motion.ul>
               <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0, transition: { delay: 0.3, duration: 0.45, ease } }} exit={{ opacity: 0 }} className="mt-auto space-y-3 pt-10">
-                <Link href="/contact/" onClick={() => setOpen(false)} className="flex h-14 w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-violet to-[#9a68ee] text-[16px] font-semibold text-white shadow-[0_14px_30px_-14px_rgba(118,88,232,.9)]">Get a quote <ArrowUpRight size={18} /></Link>
-                <a href={company.phoneHref} className="flex h-14 w-full items-center justify-center gap-2 rounded-full border border-line bg-white text-[16px] font-semibold text-ink"><Phone size={17} /> {company.phone}</a>
+                <Link href="/contact/" onClick={() => setOpen(false)} className="flex h-[52px] w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-violet to-[#9a68ee] text-[15px] font-semibold text-white shadow-[0_14px_30px_-14px_rgba(118,88,232,.9)]">Get a quote <ArrowUpRight size={18} /></Link>
+                <a href={company.phoneHref} className="flex h-[52px] w-full items-center justify-center gap-2 rounded-full border border-line bg-white text-[15px] font-semibold text-ink"><Phone size={17} /> {company.phone}</a>
                 <p className="pt-2 text-center text-[13px] text-mute">{company.email}</p>
               </motion.div>
             </div>
