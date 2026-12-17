@@ -1,0 +1,328 @@
+{
+"signages": [
+{
+"src": "signages-01",
+"w": 1600,
+"h": 1200
+},
+{
+"src": "signages-02",
+"w": 1600,
+"h": 1200
+},
+{
+"src": "signages-03",
+"w": 1600,
+"h": 1200
+},
+{
+"src": "signages-04",
+"w": 1600,
+"h": 1200
+},
+{
+"src": "signages-05",
+"w": 1100,
+"h": 770
+},
+{
+"src": "signages-06",
+"w": 1041,
+"h": 780
+},
+{
+"src": "signages-07",
+"w": 1040,
+"h": 780
+},
+{
+"src": "signages-08",
+"w": 1280,
+"h": 960
+}
+],
+"in-store": [
+{
+"src": "in-store-01",
+"w": 1280,
+"h": 720
+},
+{
+"src": "in-store-02",
+"w": 780,
+"h": 1040
+},
+{
+"src": "in-store-03",
+"w": 1078,
+"h": 810
+},
+{
+"src": "in-store-04",
+"w": 1100,
+"h": 572
+},
+{
+"src": "in-store-05",
+"w": 329,
+"h": 247
+},
+{
+"src": "in-store-06",
+"w": 298,
+"h": 225
+}
+],
+"fixtures": [
+{
+"src": "fixtures-01",
+"w": 1406,
+"h": 900
+},
+{
+"src": "fixtures-02",
+"w": 1167,
+"h": 746
+},
+{
+"src": "fixtures-03",
+"w": 1280,
+"h": 720
+},
+{
+"src": "fixtures-04",
+"w": 1243,
+"h": 934
+},
+{
+"src": "fixtures-05",
+"w": 1243,
+"h": 892
+},
+{
+"src": "fixtures-06",
+"w": 559,
+"h": 746
+},
+{
+"src": "fixtures-07",
+"w": 1280,
+"h": 678
+},
+{
+"src": "fixtures-08",
+"w": 560,
+"h": 746
+}
+],
+"visual-branding": [
+{
+"src": "visual-branding-01",
+"w": 463,
+"h": 1280
+},
+{
+"src": "visual-branding-02",
+"w": 919,
+"h": 457
+},
+{
+"src": "visual-branding-03",
+"w": 539,
+"h": 488
+},
+{
+"src": "visual-branding-04",
+"w": 896,
+"h": 454
+},
+{
+"src": "visual-branding-05",
+"w": 295,
+"h": 453
+},
+{
+"src": "visual-branding-06",
+"w": 468,
+"h": 624
+},
+{
+"src": "visual-branding-07",
+"w": 276,
+"h": 483
+}
+],
+"activations": [
+{
+"src": "activations-01",
+"w": 1600,
+"h": 1200
+},
+{
+"src": "activations-02",
+"w": 967,
+"h": 1288
+},
+{
+"src": "activations-03",
+"w": 1280,
+"h": 960
+},
+{
+"src": "activations-04",
+"w": 1280,
+"h": 960
+}
+],
+"exhibitions": [
+{
+"src": "exhibitions-01",
+"w": 1280,
+"h": 720
+},
+{
+"src": "exhibitions-02",
+"w": 1280,
+"h": 720
+},
+{
+"src": "exhibitions-03",
+"w": 1040,
+"h": 571
+},
+{
+"src": "exhibitions-04",
+"w": 1038,
+"h": 572
+},
+{
+"src": "exhibitions-05",
+"w": 1280,
+"h": 720
+},
+{
+"src": "exhibitions-06",
+"w": 1280,
+"h": 853
+},
+{
+"src": "exhibitions-07",
+"w": 1280,
+"h": 960
+},
+{
+"src": "exhibitions-08",
+"w": 1280,
+"h": 853
+},
+{
+"src": "exhibitions-09",
+"w": 1280,
+"h": 960
+},
+{
+"src": "exhibitions-10",
+"w": 1067,
+"h": 800
+},
+{
+"src": "exhibitions-11",
+"w": 1040,
+"h": 780
+}
+],
+"promotional": [
+{
+"src": "promotional-01",
+"w": 811,
+"h": 1082
+},
+{
+"src": "promotional-02",
+"w": 750,
+"h": 1000
+},
+{
+"src": "promotional-03",
+"w": 817,
+"h": 1090
+}
+],
+"wall-painting": [
+{
+"src": "wall-painting-01",
+"w": 1600,
+"h": 684
+},
+{
+"src": "wall-painting-02",
+"w": 974,
+"h": 576
+},
+{
+"src": "wall-painting-03",
+"w": 1377,
+"h": 730
+},
+{
+"src": "wall-painting-04",
+"w": 722,
+"h": 520
+},
+{
+"src": "wall-painting-05",
+"w": 1017,
+"h": 762
+},
+{
+"src": "wall-painting-06",
+"w": 1298,
+"h": 730
+},
+{
+"src": "wall-painting-07",
+"w": 1298,
+"h": 730
+},
+{
+"src": "wall-painting-08",
+"w": 1152,
+"h": 576
+},
+{
+"src": "wall-painting-09",
+"w": 699,
+"h": 426
+},
+{
+"src": "wall-painting-10",
+"w": 680,
+"h": 417
+},
+{
+"src": "wall-painting-11",
+"w": 319,
+"h": 504
+},
+{
+"src": "wall-painting-12",
+"w": 328,
+"h": 504
+},
+{
+"src": "wall-painting-13",
+"w": 1600,
+"h": 927
+},
+{
+"src": "wall-painting-14",
+"w": 1202,
+"h": 585
+},
+{
+"src": "wall-painting-15",
+"w": 1062,
+"h": 569
+}
+]
+}

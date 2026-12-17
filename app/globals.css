@@ -1,26 +1,115 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* AMS design tokens
+   Fixed palette: navy, indigo, violet, lavender, soft lavender, off-white.
+   Semantic colours (night = section background, ink = text, mute, panel, line, sun = accent) are CSS variables,
+   so any section with .on-dark flips them automatically; light is the default. */
+@theme {
+  --color-navy: #0d1023;
+  --color-indigo: #201b46;
+  --color-violet: #7658e8;
+  --color-lavender: #d28af5;
+  --color-soft: #eae7fa;
+  --color-off: #f8f8fc;
+  --color-brand: #201b46;
+  --font-display: var(--font-manrope), system-ui, sans-serif;
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
+  /* Typography scale: one family (Manrope), weight carries the hierarchy */
+  --tracking-display: -0.045em;
 }
-
+/* inline: utilities read the scoped variables directly, so .on-dark can flip them */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-night: var(--c-bg);
+  --color-ink: var(--c-ink);
+  --color-mute: var(--c-mute);
+  --color-panel: var(--c-panel);
+  --color-panel-2: var(--c-panel-2);
+  --color-line: var(--c-line);
+  --color-sun: var(--c-accent);
+}
+:root, .on-light { --c-bg: #ffffff; --c-ink: #171827; --c-mute: #5f6076; --c-panel: #f8f8fc; --c-panel-2: #eae7fa; --c-line: #e4e1f2; --c-accent: #6547dc; }
+.on-light { color: var(--c-ink); }
+.on-dark { --c-bg: #0d1023; --c-ink: #ffffff; --c-mute: #a9abc6; --c-panel: #201b46; --c-panel-2: #2a2560; --c-line: #2d2b52; --c-accent: #d28af5; color: var(--c-ink); }
+
+/* Lavender gradient for highlighted words */
+.text-gradient { background: linear-gradient(95deg, #d28af5 0%, #a98bff 55%, #8a6dff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.on-light .text-gradient, :root .text-gradient-light { background-image: linear-gradient(95deg, #7658e8 0%, #a04fd6 100%); }
+.on-dark .text-gradient { background-image: linear-gradient(95deg, #d28af5 0%, #a98bff 55%, #8a6dff 100%); }
+
+/* Subtle grid used on dark sections */
+.bg-grid { background-image: linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px); background-size: 56px 56px; mask-image: radial-gradient(ellipse 80% 70% at 60% 40%, #000 40%, transparent 100%); }
+.on-light .bg-grid { background-image: linear-gradient(rgba(118,88,232,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(118,88,232,.07) 1px, transparent 1px); }
+
+/* Oversized outline type in backgrounds */
+.outline-type { color: transparent; -webkit-text-stroke: 1.5px rgba(210,138,245,.16); }
+.on-light .outline-type { -webkit-text-stroke: 1.5px rgba(118,88,232,.14); }
+
+html { scroll-behavior: smooth; scroll-padding-top: 96px; background: #fff; }
+body { background: #fff; color: var(--c-ink); font-family: var(--font-sans); font-weight: 450; font-size: 16px; line-height: 1.65; letter-spacing: -0.006em; overflow-x: clip; font-optical-sizing: auto; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+@layer base {
+/* Editorial heading system */
+h1, h2, h3, h4 { font-family: var(--font-display); text-wrap: balance; font-feature-settings: "ss01" off; }
+h1 { font-weight: 800; letter-spacing: -0.045em; line-height: 0.98; }
+h2 { font-weight: 750; letter-spacing: -0.035em; line-height: 1.04; }
+h3 { font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
+h4 { font-weight: 650; letter-spacing: -0.01em; }
+p { text-wrap: pretty; }
+button, input, select, textarea { font: inherit; letter-spacing: inherit; }
+.tabular-nums { font-variant-numeric: tabular-nums; }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Logo: plate in the logo's own violet, soft brand shadow, gentle entrance */
+.logo-plate { box-shadow: inset 0 0 0 1px rgba(255,255,255,.08), 0 6px 18px -10px rgba(67,34,180,.75); }
+.logo-plate:hover { box-shadow: inset 0 0 0 1px rgba(255,255,255,.12), 0 12px 26px -12px rgba(67,34,180,.85); }
+.on-dark .logo-plate { box-shadow: inset 0 0 0 1px rgba(255,255,255,.10), 0 10px 30px -14px rgba(118,88,232,.7); }
+@keyframes logo-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.logo-in { animation: logo-in .7s cubic-bezier(.22,1,.36,1) .05s both; }
+@media (prefers-reduced-motion: reduce) { .logo-in { animation: none; } }
+:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 2px; }
+::selection { background: #d28af5; color: #0d1023; }
+
+
+/* Infinite marquee: content is duplicated, the track slides by half its width */
+@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee { display: flex; width: max-content; animation: marquee var(--speed, 40s) linear infinite; }
+.marquee.reverse { animation-direction: reverse; }
+.marquee-wrap:hover .marquee { animation-play-state: paused; }
+.fade-edges { mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+
+@keyframes header-in { from { opacity: 0; } }
+.header-in { animation: header-in .8s ease both; }
+
+
+
+
+/* Hide scrollbar on horizontal strips */
+.no-bar { scrollbar-width: none; }
+.no-bar::-webkit-scrollbar { display: none; }
+
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .marquee { animation: none; }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+/* Slow-drifting colour fields behind the hero */
+@keyframes drift-a { 50% { transform: translate(8%, 6%) scale(1.08); } }
+@keyframes drift-b { 50% { transform: translate(-10%, -4%) scale(1.12); } }
+.aurora::before, .aurora::after { content: ""; position: absolute; border-radius: 9999px; filter: blur(80px); pointer-events: none; }
+.aurora::before { width: 55vw; height: 55vw; max-width: 760px; max-height: 760px; right: -10%; top: -20%; background: rgba(118, 88, 232, .35); animation: drift-a 18s ease-in-out infinite; }
+.aurora::after { width: 40vw; height: 40vw; max-width: 520px; max-height: 520px; left: -12%; bottom: -10%; background: rgba(210, 138, 245, .16); animation: drift-b 22s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .aurora::before, .aurora::after { animation: none; } }
+
+/* Inline image capsule inside headlines */
+.capsule { display: inline-block; height: .78em; width: 1.75em; border-radius: 9999px; object-fit: cover; vertical-align: -0.06em; margin: 0 .12em; }
+
+/* Above-the-fold entrances run in CSS so they start at first paint, before JavaScript loads */
+@keyframes rise { from { transform: translateY(110%); } }
+@keyframes fade-up { from { opacity: 0; transform: translateY(18px); } }
+@keyframes clip-in { from { clip-path: inset(100% 0 0 0 round 28px); } to { clip-path: inset(0 0 0 0 round 28px); } }
+.line-rise { display: block; animation: rise 1s cubic-bezier(.22,1,.36,1) both; }
+.fade-in-up { animation: fade-up .9s cubic-bezier(.22,1,.36,1) both; }
+.clip-in { animation: clip-in 1.2s cubic-bezier(.22,1,.36,1) both; }
+@media (prefers-reduced-motion: reduce) { .line-rise, .fade-in-up, .clip-in { animation: none; } }
