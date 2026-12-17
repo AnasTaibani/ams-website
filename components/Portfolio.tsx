@@ -68,7 +68,6 @@ function Chapter({ k, n, flip, onOpen }: { k: CatKey; n: number; flip: boolean; 
           <p className="text-gradient font-display text-[64px] font-extrabold leading-none sm:text-[88px]" aria-hidden="true">{String(n).padStart(2, "0")}</p>
           <h2 id={`h-${k}`} className="mt-3 text-[30px] font-bold leading-[1.05] sm:text-[40px]">{catLabel(k)}</h2>
           <p className="mt-4 text-[16px] leading-relaxed text-mute">{chapters[k].intro}</p>
-          <p className="mt-5 inline-flex rounded-full bg-soft px-3 py-1 text-sm font-medium text-indigo">{rest.length + 1} photographs</p>
         </motion.header>
         <div>
           <Tile p={lead} onOpen={() => onOpen(lead)} size="lg" priority={n === 1} />
@@ -172,9 +171,9 @@ export default function Portfolio() {
     document.getElementById("portfolio-top")?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 
-  const chips: { key: Cat; label: string; n: number }[] = [
-    { key: "all", label: "All work", n: photos.length },
-    ...categories.map((c) => ({ key: c.key, label: c.label, n: photos.filter((p) => p.cat === c.key).length })),
+  const chips: { key: Cat; label: string }[] = [
+    { key: "all", label: "All work" },
+    ...categories.map((c) => ({ key: c.key, label: c.label })),
   ];
 
   return (
@@ -187,7 +186,7 @@ export default function Portfolio() {
               return (
                 <button key={c.key} type="button" aria-pressed={on} onClick={() => pick(c.key)} className={`relative shrink-0 rounded-full px-4 py-2.5 text-sm font-medium transition-colors ${on ? "text-white" : "text-mute hover:text-ink"}`}>
                   {on && <motion.span layoutId="chip" className="absolute inset-0 rounded-full bg-gradient-to-r from-violet to-[#9a68ee]" transition={{ type: "spring", stiffness: 400, damping: 34 }} />}
-                  <span className="relative">{c.label} <span className={on ? "text-white/80" : "text-mute"}>{c.n}</span></span>
+                  <span className="relative">{c.label}</span>
                 </button>
               );
             })}
