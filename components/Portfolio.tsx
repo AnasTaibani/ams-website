@@ -10,7 +10,7 @@ type Cat = CatKey | "all";
 /** Photos of one category, lead image first. */
 function chapterPhotos(k: CatKey) {
   const list = photos.filter((p) => p.cat === k);
-  const lead = list.find((p) => p.src === chapters[k].lead) ?? list[0];
+  const lead = list.find((p) => p.src === chapters[k]?.lead) ?? list[0];
   return [lead, ...list.filter((p) => p !== lead)];
 }
 
@@ -67,7 +67,7 @@ function Chapter({ k, n, flip, onOpen }: { k: CatKey; n: number; flip: boolean; 
         <motion.header initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8, ease }} className="lg:sticky lg:top-40 lg:self-start">
           <p className="text-gradient font-display text-[64px] font-extrabold leading-none sm:text-[88px]" aria-hidden="true">{String(n).padStart(2, "0")}</p>
           <h2 id={`h-${k}`} className="mt-3 text-[30px] font-bold leading-[1.05] sm:text-[40px]">{catLabel(k)}</h2>
-          <p className="mt-4 text-[16px] leading-relaxed text-mute">{chapters[k].intro}</p>
+          <p className="mt-4 text-[16px] leading-relaxed text-mute">{chapters[k]?.intro}</p>
         </motion.header>
         <div>
           <Tile p={lead} onOpen={() => onOpen(lead)} size="lg" priority={n === 1} />

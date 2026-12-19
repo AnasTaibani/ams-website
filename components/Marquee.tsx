@@ -9,7 +9,7 @@ export function LogoMarquee() {
         {row.map((c, i) => (
           <li key={i} aria-hidden={i >= clients.length} className="flex h-20 w-40 shrink-0 items-center justify-center rounded-2xl bg-white px-5 transition-transform duration-500 hover:-translate-y-1 sm:h-24 sm:w-48">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`/clients/${c.src}.webp`} alt={i < clients.length ? c.name : ""} width={c.w} height={c.h} className="max-h-[60%] w-auto max-w-[85%] object-contain" loading="lazy" />
+            <img src={c.url} alt={i < clients.length ? c.name : ""} width={c.w} height={c.h} className="max-h-[60%] w-auto max-w-[85%] object-contain" loading="lazy" />
           </li>
         ))}
       </ul>

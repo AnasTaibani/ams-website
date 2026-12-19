@@ -1,4 +1,4 @@
-import { img } from "@/lib/site";
+import { company, img } from "@/lib/site";
 import Button from "@/components/Button";
 import { FadeUp, LineReveal } from "@/components/motion";
 
@@ -62,7 +62,7 @@ export function CtaBand({ title = "Have a store, a launch or a campaign coming u
           </div>
           <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:flex-wrap">
             <Button href="/contact/" className="justify-center">Start a project</Button>
-            <Button href="https://wa.me/919820232429" variant="light" external className="justify-center">WhatsApp us</Button>
+            <Button href={company.whatsappBase} variant="light" external className="justify-center">WhatsApp us</Button>
           </div>
         </div>
       </FadeUp>

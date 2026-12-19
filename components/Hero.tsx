@@ -4,21 +4,22 @@ import { useRef } from "react";
 import Button from "@/components/Button";
 import { LineReveal, RotatingWord } from "@/components/motion";
 import NetworkCanvas from "@/components/NetworkCanvas";
-import { captionFor, img, photos } from "@/lib/site";
+import { captionFor, img, photoByKey } from "@/lib/site";
 
 const showcase = [
-  { src: "signages-03", h: "h-[300px] sm:h-[360px] lg:h-[460px]", speed: 40, cls: "lg:mt-24" },
-  { src: "exhibitions-08", h: "h-[300px] sm:h-[420px] lg:h-[560px]", speed: -50, cls: "" },
-  { src: "wall-painting-13", h: "h-[300px] sm:h-[340px] lg:h-[420px]", speed: 70, cls: "lg:mt-40" },
+  { src: "signages-03", fallback: "Facade signage – ACP with box letters", h: "h-[300px] sm:h-[360px] lg:h-[460px]", speed: 40, cls: "lg:mt-24" },
+  { src: "exhibitions-08", fallback: "Exhibitions", h: "h-[300px] sm:h-[420px] lg:h-[560px]", speed: -50, cls: "" },
+  { src: "wall-painting-13", fallback: "High-rise wall painting", h: "h-[300px] sm:h-[340px] lg:h-[420px]", speed: 70, cls: "lg:mt-40" },
 ];
 
-function ShowcaseCard({ src, h, speed, cls, i }: (typeof showcase)[number] & { i: number }) {
+function ShowcaseCard({ src, fallback, h, speed, cls, i }: (typeof showcase)[number] & { i: number }) {
   const ref = useRef<HTMLDivElement>(null);
   const reduce = useReducedMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
   const y = useTransform(scrollYProgress, [0, 1], reduce ? [0, 0] : [speed, -speed]);
   const scale = useTransform(scrollYProgress, [0, 0.5, 1], reduce ? [1, 1, 1] : [1.12, 1, 1.06]);
-  const label = captionFor(photos.find((p) => p.src === src)!);
+  const p = photoByKey(src);
+  const label = p ? captionFor(p) : fallback;
   return (
     <motion.figure
       ref={ref}

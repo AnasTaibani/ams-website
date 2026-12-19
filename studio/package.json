@@ -1,0 +1,27 @@
+{
+  "name": "ams-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Content editor (Sanity Studio) for the Alphabets Marketing Solutions website",
+  "scripts": {
+    "dev": "sanity dev",
+    "build": "sanity build",
+    "deploy": "sanity deploy",
+    "seed": "sanity exec scripts/seed.mjs --with-user-token"
+  },
+  "dependencies": {
+    "@sanity/orderable-document-list": "^3.0.3",
+    "@sanity/vision": "^7.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0",
+    "@sanity/icons": "^5.4.1",
+    "@sanity/ui": "^4.4.16",
+    "lexorank": "^1.0.5"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^20"
+  }
+}

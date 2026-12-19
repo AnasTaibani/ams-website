@@ -4,6 +4,7 @@ import ClientLogos from "@/components/ClientLogos";
 import { Container, CtaBand, Kicker, PageHero } from "@/components/ui/layout";
 import { FadeUp, Stagger, StaggerItem } from "@/components/motion";
 import Button from "@/components/Button";
+import { testimonials } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Testimonials",
@@ -12,7 +13,6 @@ export const metadata: Metadata = {
 
 // Add approved reviews here; the page shows them as cards. Leave empty until reviews are approved.
 // Example: { quote: "…", name: "Full name", role: "Designation", company: "Company" }
-const testimonials: { quote: string; name: string; role: string; company: string }[] = [];
 
 export default function Testimonials() {
   return (
@@ -30,11 +30,11 @@ export default function Testimonials() {
           {testimonials.length > 0 ? (
             <Stagger as="ul" className="mt-20 grid gap-4 md:grid-cols-2">
               {testimonials.map((t) => (
-                <StaggerItem as="li" key={t.name} className="flex flex-col rounded-[24px] border border-line bg-off p-8">
+                <StaggerItem as="li" key={t.name + t.quote.slice(0, 20)} className="flex flex-col rounded-[24px] border border-line bg-off p-8">
                   <Quote size={32} className="text-sun" aria-hidden="true" />
                   <blockquote className="mt-5 flex-1 text-[19px] leading-relaxed">{t.quote}</blockquote>
                   <p className="mt-6 font-semibold">{t.name}</p>
-                  <p className="text-sm text-mute">{t.role}, {t.company}</p>
+                  <p className="text-sm text-mute">{[t.role, t.company].filter(Boolean).join(", ")}</p>
                 </StaggerItem>
               ))}
             </Stagger>

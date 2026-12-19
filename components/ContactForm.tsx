@@ -60,7 +60,7 @@ function asText(f: Fields) {
 }
 const mailtoFor = (f: Fields) =>
   `mailto:${company.email}?subject=${encodeURIComponent(`Website enquiry from ${f.name || "a visitor"}`)}&body=${encodeURIComponent(asText(f))}`;
-const whatsappFor = (f: Fields) => `https://wa.me/919820232429?text=${encodeURIComponent(`Hi, I'd like to discuss a project.\n\n${asText(f)}`)}`;
+const whatsappFor = (f: Fields) => `${company.whatsappBase}?text=${encodeURIComponent(`Hi, I'd like to discuss a project.\n\n${asText(f)}`)}`;
 
 export default function ContactForm() {
   const [f, setF] = useState<Fields>(empty);

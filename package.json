@@ -4,8 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "build": "node scripts/fetch-content.mjs && next build",
+    "start": "next start",
+    "content": "node scripts/fetch-content.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.94.0",

@@ -7,16 +7,10 @@ import ServiceList from "@/components/ServiceList";
 import WorkGallery from "@/components/WorkGallery";
 import Faq from "@/components/Faq";
 import Button from "@/components/Button";
-import { img, process } from "@/lib/site";
+import { img, process, stats } from "@/lib/site";
 
 const keywords = ["Retail design", "Signages", "In-store branding", "Fixtures & fit-outs", "Visual branding", "Dealer meets", "BTL activations", "Rural marketing", "Exhibitions", "Promotional units", "Wall painting", "High-rise walls", "Digital wall print"];
 
-const stats = [
-  { n: <><Counter to={35} />M+</>, l: "sq ft of wall painting executed" },
-  { n: <Counter to={13} />, l: "leading brands on our client list" },
-  { n: <><Counter to={15} /> days</>, l: "between geo-tagged progress reports" },
-  { n: <><Counter to={7} /> days</>, l: "to make corrections wherever required" },
-];
 
 export default function Home() {
   return (
@@ -45,8 +39,8 @@ export default function Home() {
           <Stagger className="mt-16 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
             {stats.map((s, i) => (
               <StaggerItem key={i} className="rounded-[24px] border border-line bg-white p-6 shadow-[0_20px_40px_-30px_rgba(32,27,70,.35)] sm:p-8">
-                <p className="font-display text-[34px] font-extrabold leading-none text-indigo sm:text-[52px]">{s.n}</p>
-                <p className="mt-3 text-sm leading-snug text-mute">{s.l}</p>
+                <p className="font-display text-[34px] font-extrabold leading-none text-indigo sm:text-[52px]"><Counter to={s.value} />{s.suffix}</p>
+                <p className="mt-3 text-sm leading-snug text-mute">{s.label}</p>
               </StaggerItem>
             ))}
           </Stagger>
