@@ -99,6 +99,7 @@ export const testimonial = defineType({
     defineField({ name: "name", title: "Person's name", type: "string", validation: (r) => r.required() }),
     defineField({ name: "role", title: "Role / designation", type: "string" }),
     defineField({ name: "company", title: "Company", type: "string" }),
+    defineField({ name: "client", title: "Company logo", description: "Optional. Pick the company from Client logos to show its logo on the card.", type: "reference", to: [{ type: "client" }] }),
   ],
   preview: { select: { title: "name", subtitle: "company", quote: "quote" }, prepare: ({ title, subtitle, quote }) => ({ title, subtitle: subtitle || (quote ? String(quote).slice(0, 60) + "…" : "") }) },
 });

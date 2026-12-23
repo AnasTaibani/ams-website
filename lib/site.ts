@@ -79,4 +79,5 @@ export const process: { t: string; d: string }[] = [
 // ---- FAQ (answers from the company profile) ----
 export const faqs: { q: string; a: string }[] = c.faqs;
 
-export const testimonials: { quote: string; name: string; role: string; company: string }[] = c.testimonials;
+export type Testimonial = { quote: string; name: string; role: string; company: string; logo: { url: string; w: number; h: number; alt: string } | null };
+export const testimonials: Testimonial[] = c.testimonials as Testimonial[];

@@ -99,7 +99,7 @@ async function run() {
   tx = client.transaction();
   content.faqs.forEach((f, i) => tx.createOrReplace({ _id: `faq-${i + 1}`, _type: "faq", question: f.q, answer: f.a, orderRank: faqRanks[i] }));
   const tRanks = ranks(content.testimonials.length);
-  content.testimonials.forEach((t, i) => tx.createOrReplace({ _id: `testimonial-${i + 1}`, _type: "testimonial", ...t, orderRank: tRanks[i] }));
+  content.testimonials.forEach(({ logo, ...t }, i) => tx.createOrReplace({ _id: `testimonial-${i + 1}`, _type: "testimonial", ...t, ...(logo?.url?.includes("/clients/") ? { client: ref(`client-${logo.url.split("/").pop().replace(".webp", "")}`) } : {}), orderRank: tRanks[i] }));
   await tx.commit();
   console.log(`✓ ${content.faqs.length} FAQs, ${content.testimonials.length} testimonials`);
 

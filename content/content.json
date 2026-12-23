@@ -908,7 +908,27 @@
       "h": 210
     }
   ],
-  "testimonials": [],
+  "testimonials": [
+    {
+      "quote": "Working with Alphabets Marketing Solutions has been a great experience. Their team has been extremely supportive in organising contractor shop meets and ensuring everything runs smoothly. What really stands out is their ownership, commitment and willingness to go the extra mile. From planning to execution, they take care of every detail and ensure things are delivered on time. It’s always a pleasure working with a team that is dependable, easy to work with and truly committed to getting things done. I especially liked their post event/delivery services. Their back end team is good with data submission and follow-ups. I wish the best to Alphabets and team. May you grow as high as the Alphabet Inc.",
+      "name": "Satish Konar",
+      "role": "GTM – Influencer Marketing Head",
+      "company": "Kansai Nerolac",
+      "logo": {
+        "url": "/clients/nerolac.webp",
+        "w": 225,
+        "h": 225,
+        "alt": "Nerolac"
+      }
+    },
+    {
+      "quote": "Our association with Alphabets Marketing Solutions has been extremely satisfying. Their team demonstrates excellent coordination, dedication and a strong sense of responsibility at every stage. What we value most is their ability to understand the requirements and ensure smooth, hassle-free execution. They consistently deliver quality work with great attention to detail and timely completion. Truly a dependable partner who believes in taking ownership and getting things done right!",
+      "name": "Mayur Pisat",
+      "role": "GM – Purchase",
+      "company": "GP Petroleums Ltd.",
+      "logo": null
+    }
+  ],
   "featured": [
     "fixtures-01",
     "signages-05",

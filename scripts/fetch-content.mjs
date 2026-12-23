@@ -38,7 +38,7 @@ const QUERY = `{
   "categories": *[_type == "category"] | order(orderRank){"key": slug.current, "label": title, intro, "lead": leadPhoto._ref},
   "photos": *[_type == "photo" && defined(image.asset) && defined(category->slug.current)] | order(orderRank){_id, caption, "cat": category->slug.current, "image": image${img}},
   "clients": *[_type == "client" && defined(logo.asset)] | order(orderRank){_id, name, "logo": logo${img}},
-  "testimonials": *[_type == "testimonial"] | order(orderRank){quote, name, role, company}
+  "testimonials": *[_type == "testimonial"] | order(orderRank){quote, name, role, company, "logo": client->{name, "img": logo${img}}}
 }`;
 
 // Sanity image CDN: resized, served as WebP/AVIF where supported
@@ -67,7 +67,7 @@ function transform(d) {
     categories: d.categories.map((c) => ({ key: c.key, label: c.label, intro: c.intro || "", lead: c.lead || "" })),
     photos,
     clients: d.clients.map((c) => ({ name: c.name, src: c._id, url: cdn(c.logo.url, 400), w: c.logo.w, h: c.logo.h })),
-    testimonials: d.testimonials.map((t) => ({ quote: t.quote, name: t.name, role: t.role || "", company: t.company || "" })),
+    testimonials: d.testimonials.map((t) => ({ quote: t.quote, name: t.name, role: t.role || "", company: t.company || "", logo: t.logo?.img?.url ? { url: cdn(t.logo.img.url, 240), w: t.logo.img.w, h: t.logo.img.h, alt: t.logo.name || t.company || "" } : null })),
     featured: s.featured || [],
   };
 }
