@@ -446,6 +446,16 @@
       "tag": "Promotional Units"
     },
     {
+      "src": "wall-painting-15",
+      "url": "/work/wall-painting-15.webp",
+      "urlSm": "/work/wall-painting-15-sm.webp",
+      "w": 1062,
+      "h": 569,
+      "cat": "ooh-advertising",
+      "caption": "",
+      "tag": "High-Rise Wall Painting"
+    },
+    {
       "src": "wall-painting-13",
       "url": "/work/wall-painting-13.webp",
       "urlSm": "/work/wall-painting-13-sm.webp",
@@ -456,14 +466,34 @@
       "tag": "High-Rise Wall Painting"
     },
     {
-      "src": "wall-painting-15",
-      "url": "/work/wall-painting-15.webp",
-      "urlSm": "/work/wall-painting-15-sm.webp",
-      "w": 1062,
-      "h": 569,
+      "src": "wall-painting-14",
+      "url": "/work/wall-painting-14.webp",
+      "urlSm": "/work/wall-painting-14-sm.webp",
+      "w": 1202,
+      "h": 585,
       "cat": "ooh-advertising",
-      "caption": "",
+      "caption": "Rooftop branding seen from the main road",
       "tag": "High-Rise Wall Painting"
+    },
+    {
+      "src": "wall-painting-11",
+      "url": "/work/wall-painting-11.webp",
+      "urlSm": "/work/wall-painting-11-sm.webp",
+      "w": 319,
+      "h": 504,
+      "cat": "ooh-advertising",
+      "caption": "Digital wall print on a water tank",
+      "tag": "Digital Wall Print"
+    },
+    {
+      "src": "wall-painting-12",
+      "url": "/work/wall-painting-12.webp",
+      "urlSm": "/work/wall-painting-12-sm.webp",
+      "w": 328,
+      "h": 504,
+      "cat": "ooh-advertising",
+      "caption": "Digital wall print on a water tank",
+      "tag": "Digital Wall Print"
     },
     {
       "src": "activations-01",
@@ -621,16 +651,6 @@
       "urlSm": "/work/wall-painting-09-sm.webp",
       "w": 699,
       "h": 426,
-      "cat": "rural-marketing",
-      "caption": "Digital wall print",
-      "tag": "Wall Painting"
-    },
-    {
-      "src": "wall-painting-11",
-      "url": "/work/wall-painting-11.webp",
-      "urlSm": "/work/wall-painting-11-sm.webp",
-      "w": 319,
-      "h": 504,
       "cat": "rural-marketing",
       "caption": "Digital wall print",
       "tag": "Wall Painting"
