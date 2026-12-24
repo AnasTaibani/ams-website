@@ -33,12 +33,12 @@ if (!projectId && !process.env.SANITY_MOCK_RESPONSE) {
 const img = `{"id": asset->_id, "url": asset->url, "w": asset->metadata.dimensions.width, "h": asset->metadata.dimensions.height}`;
 const QUERY = `{
   "settings": *[_id == "siteSettings"][0]{companyName, shortName, phone, whatsappNumber, email, city, tagline, stats[]{value, suffix, label}, "featured": featured[]._ref},
-  "services": *[_type == "service" && defined(photo.asset)] | order(orderRank){title, "id": slug.current, line, body, points, "photo": photo{alt, ...${img}}},
+  "services": *[_type == "service" && defined(photo.asset)] | order(orderRank){title, "id": slug.current, line, body, points, subs[]{title, body}, "photo": photo{alt, ...${img}}},
   "faqs": *[_type == "faq"] | order(orderRank){"q": question, "a": answer},
   "categories": *[_type == "category"] | order(orderRank){"key": slug.current, "label": title, intro, "lead": leadPhoto._ref},
-  "photos": *[_type == "photo" && defined(image.asset) && defined(category->slug.current)] | order(orderRank){_id, caption, "cat": category->slug.current, "image": image${img}},
+  "photos": *[_type == "photo" && defined(image.asset) && defined(category->slug.current)] | order(orderRank){_id, caption, tag, "cat": category->slug.current, "image": image${img}},
   "clients": *[_type == "client" && defined(logo.asset)] | order(orderRank){_id, name, "logo": logo${img}},
-  "testimonials": *[_type == "testimonial"] | order(orderRank){quote, name, role, company, "logo": client->{name, "img": logo${img}}}
+  "testimonials": *[_type == "testimonial"] | order(orderRank){quote, name, role, company, highlights, "logo": client->{name, "img": logo${img}}}
 }`;
 
 // Sanity image CDN: resized, served as WebP/AVIF where supported
@@ -55,19 +55,19 @@ async function load() {
 function transform(d) {
   const s = d.settings;
   if (!s) throw new Error('No "Company details" document published yet');
-  const photos = d.photos.map((p) => ({ src: p._id, url: cdn(p.image.url, 1600), urlSm: cdn(p.image.url, 720), w: p.image.w, h: p.image.h, cat: p.cat, caption: p.caption || "" }));
+  const photos = d.photos.map((p) => ({ src: p._id, url: cdn(p.image.url, 1600), urlSm: cdn(p.image.url, 720), w: p.image.w, h: p.image.h, cat: p.cat, tag: p.tag || "", caption: p.caption || "" }));
   if (!photos.length) throw new Error("No portfolio photos published yet");
   if (!d.services.length) throw new Error("No services published yet");
   return {
     source: "sanity",
     company: { name: s.companyName, short: s.shortName || "AMS", phone: s.phone, whatsappNumber: s.whatsappNumber, email: s.email, city: s.city || "", tagline: s.tagline || "" },
     stats: (s.stats || []).map((x) => ({ value: x.value ?? 0, suffix: x.suffix || "", label: x.label || "" })),
-    services: d.services.map((x) => ({ id: x.id, title: x.title, line: x.line || "", body: x.body || "", points: x.points || [], photo: { src: x.photo.id, url: cdn(x.photo.url, 1600), urlSm: cdn(x.photo.url, 720), alt: x.photo.alt || x.title } })),
+    services: d.services.map((x) => ({ id: x.id, title: x.title, line: x.line || "", body: x.body || "", points: x.points || [], subs: (x.subs || []).map((u) => ({ title: u.title, body: u.body || "" })), photo: { src: x.photo.id, url: cdn(x.photo.url, 1600), urlSm: cdn(x.photo.url, 720), alt: x.photo.alt || x.title } })),
     faqs: d.faqs,
     categories: d.categories.map((c) => ({ key: c.key, label: c.label, intro: c.intro || "", lead: c.lead || "" })),
     photos,
     clients: d.clients.map((c) => ({ name: c.name, src: c._id, url: cdn(c.logo.url, 400), w: c.logo.w, h: c.logo.h })),
-    testimonials: d.testimonials.map((t) => ({ quote: t.quote, name: t.name, role: t.role || "", company: t.company || "", logo: t.logo?.img?.url ? { url: cdn(t.logo.img.url, 240), w: t.logo.img.w, h: t.logo.img.h, alt: t.logo.name || t.company || "" } : null })),
+    testimonials: d.testimonials.map((t) => ({ quote: t.quote, name: t.name, role: t.role || "", company: t.company || "", highlights: t.highlights || [], logo: t.logo?.img?.url ? { url: cdn(t.logo.img.url, 240), w: t.logo.img.w, h: t.logo.img.h, alt: t.logo.name || t.company || "" } : null })),
     featured: s.featured || [],
   };
 }

@@ -7,7 +7,7 @@
     "whatsappNumber": "919820232429",
     "email": "sajee@alphabetsms.com",
     "city": "Mumbai, Maharashtra",
-    "tagline": "At AMS, we turn retail spaces into brand stories."
+    "tagline": "The Brand Architect. At AMS, we turn retail spaces into brand stories."
   },
   "stats": [
     {
@@ -33,10 +33,10 @@
   ],
   "services": [
     {
-      "id": "retail-design",
-      "title": "Retail Design Development",
+      "id": "retail-branding",
+      "title": "Retail Branding",
       "line": "Transforming spaces. Elevating experiences.",
-      "body": "We craft immersive, brand-aligned retail environments that attract foot traffic and convert it into meaningful customer engagement. We study the customer journey and your brand positioning, then design layouts that optimise visibility, product placement and in-store flow.",
+      "body": "In-store branding, visual merchandising, and point-of-sale solutions to create impactful customer experiences.",
       "points": [
         "Strategic space planning to improve shopper navigation",
         "Visual merchandising concepts tailored to brand identity",
@@ -48,123 +48,98 @@
         "src": "fixtures-04",
         "url": "/work/fixtures-04.webp",
         "urlSm": "/work/fixtures-04-sm.webp",
-        "alt": "Retail store interior with branded wall shelving and display counter"
-      }
+        "alt": "Retail fit-out with branded counter and wall fixtures"
+      },
+      "subs": [
+        {
+          "title": "Retail Design & Development",
+          "body": "We craft immersive, brand-aligned retail environments that attract foot traffic and convert it into meaningful customer engagement. We study the customer journey and your brand positioning, then design layouts that optimise visibility, product placement and in-store flow."
+        },
+        {
+          "title": "In-store Branding",
+          "body": "Counter branding in sunboard with printed eco-solvent vinyl, counter-top branding on toughened glass, and wall branding that carries your brand right up to the point of purchase."
+        },
+        {
+          "title": "Visual Branding & Merchandising",
+          "body": "Backlit displays, window and wall graphics, pillar wraps and standees that carry your campaign into the store and hold the shopper's eye."
+        },
+        {
+          "title": "Signages",
+          "body": "Facade signage in ACP with box letters, backlit signage with printed fabric, and shop signage, built to stay bright and consistent across every outlet."
+        },
+        {
+          "title": "Fixtures & Fit-outs",
+          "body": "Island fixtures, wall fixtures, complete store fixtures and shop-in-shop systems: modular wall bays and free-standing gondolas in powder-coated CRC pipes and laminated wood, built for high-traffic retail."
+        },
+        {
+          "title": "Point-of-Sale & Promotional Units",
+          "body": "Counter display units, branded umbrellas and kiosks, and character cut-outs that keep your brand in front of customers at the point of sale."
+        },
+        {
+          "title": "Material Consultation & Fabrication",
+          "body": "Expert material consultation aligned with current market trends and your requirements. We select the right materials for aesthetics, durability and cost, and get them fabricated at state-of-the-art facilities for precision, quality and timely execution."
+        }
+      ]
     },
     {
-      "id": "material-fabrication",
-      "title": "Material Consultation & Fabrication",
-      "line": "Balancing innovation, durability and cost.",
-      "body": "Expert material consultation aligned with current market trends and your requirements. We select the right materials for aesthetics, durability and cost, and get them fabricated at state-of-the-art facilities for precision, quality and timely execution.",
-      "points": [
-        "Material curation aligned with current industry trends",
-        "Recommendations customised to each project",
-        "Sourced from premium vendors and manufacturers",
-        "Tested for quality, sustainability and aesthetics"
-      ],
-      "photo": {
-        "src": "fixtures-01",
-        "url": "/work/fixtures-01.webp",
-        "urlSm": "/work/fixtures-01-sm.webp",
-        "alt": "Fabricated wood and metal island fixtures displaying sarees"
-      }
-    },
-    {
-      "id": "signages",
-      "title": "Signages",
-      "line": "Your brand, visible from the street.",
-      "body": "Facade signage in ACP with box letters, backlit signage with printed fabric, and shop signage, built to stay bright and consistent across every outlet.",
+      "id": "ooh-advertising",
+      "title": "OOH Advertising",
+      "line": "High visibility. Strong recall.",
+      "body": "High-visibility outdoor campaigns that drive recall and reach targeted audiences effectively.",
       "points": [],
       "photo": {
-        "src": "signages-03",
-        "url": "/work/signages-03.webp",
-        "urlSm": "/work/signages-03-sm.webp",
-        "alt": "Illuminated facade signage with box letters on a paint store"
-      }
+        "src": "wall-painting-15",
+        "url": "/work/wall-painting-15.webp",
+        "urlSm": "/work/wall-painting-15-sm.webp",
+        "alt": "Rooftop outdoor branding above a building"
+      },
+      "subs": [
+        {
+          "title": "High-Rise Wall Painting",
+          "body": ""
+        }
+      ]
     },
     {
-      "id": "in-store-branding",
-      "title": "In-store Branding",
-      "line": "Every counter becomes a touchpoint.",
-      "body": "Counter branding in sunboard with printed eco-solvent vinyl, counter-top branding on toughened glass, and wall branding that carries your brand right up to the point of purchase.",
-      "points": [],
-      "photo": {
-        "src": "in-store-01",
-        "url": "/work/in-store-01.webp",
-        "urlSm": "/work/in-store-01-sm.webp",
-        "alt": "Branded counter and wall graphics inside a lubricants outlet"
-      }
-    },
-    {
-      "id": "fixtures",
-      "title": "Fixtures & Fit-outs",
-      "line": "From one wall bay to a complete store.",
-      "body": "Island fixtures, wall fixtures, complete store fixtures and shop-in-shop systems: modular wall bays and free-standing gondolas in powder-coated CRC pipes and laminated wood, built for high-traffic retail.",
-      "points": [],
-      "photo": {
-        "src": "fixtures-06",
-        "url": "/work/fixtures-06.webp",
-        "urlSm": "/work/fixtures-06-sm.webp",
-        "alt": "Shop-in-shop apparel fixtures with modular wall bays"
-      }
-    },
-    {
-      "id": "visual-branding",
-      "title": "Visual Branding",
-      "line": "Campaigns that come alive in store.",
-      "body": "Backlit displays, window and wall graphics, pillar wraps and standees that carry your campaign into the store and hold the shopper's eye.",
-      "points": [],
-      "photo": {
-        "src": "visual-branding-02",
-        "url": "/work/visual-branding-02.webp",
-        "urlSm": "/work/visual-branding-02-sm.webp",
-        "alt": "Large backlit fashion campaign display in a store"
-      }
-    },
-    {
-      "id": "activations",
-      "title": "Dealer Meets & Activations",
+      "id": "activation-events-exhibitions",
+      "title": "Activation, Events & Exhibitions",
       "line": "Bringing brands face to face with people.",
-      "body": "Dealer meets, stage set-ups and on-ground brand activations, planned and managed end to end, including in rural and semi-urban markets.",
-      "points": [],
-      "photo": {
-        "src": "activations-01",
-        "url": "/work/activations-01.webp",
-        "urlSm": "/work/activations-01-sm.webp",
-        "alt": "Dealer meet venue with LED stage backdrop and seating"
-      }
-    },
-    {
-      "id": "exhibitions",
-      "title": "Exhibitions",
-      "line": "Design rendition to final build.",
-      "body": "Exhibition stalls taken from 3D design rendition through fabrication to on-site implementation, so what you approve on screen is what stands on the floor.",
+      "body": "End-to-end planning and execution of corporate events, dealer meets, product launches, trade shows, and exhibitions that leave lasting impressions.",
       "points": [],
       "photo": {
         "src": "exhibitions-06",
         "url": "/work/exhibitions-06.webp",
         "urlSm": "/work/exhibitions-06-sm.webp",
-        "alt": "Branded exhibition stall at a trade show"
-      }
+        "alt": "Exhibition stall built for a brand"
+      },
+      "subs": [
+        {
+          "title": "Dealer Meets & Activations",
+          "body": "Dealer meets, stage set-ups and on-ground brand activations, planned and managed end to end, including in rural and semi-urban markets."
+        },
+        {
+          "title": "Corporate Events",
+          "body": ""
+        },
+        {
+          "title": "Product Launches",
+          "body": ""
+        },
+        {
+          "title": "Trade Shows",
+          "body": ""
+        },
+        {
+          "title": "Exhibitions",
+          "body": "Exhibition stalls taken from 3D design rendition through fabrication to on-site implementation, so what you approve on screen is what stands on the floor."
+        }
+      ]
     },
     {
-      "id": "promotional-units",
-      "title": "Promotional Units",
-      "line": "Small formats, big recall.",
-      "body": "Counter display units, branded umbrellas and kiosks, and character cut-outs that keep your brand in front of customers at the point of sale.",
-      "points": [],
-      "photo": {
-        "src": "promotional-02",
-        "url": "/work/promotional-02.webp",
-        "urlSm": "/work/promotional-02-sm.webp",
-        "alt": "Branded promotional umbrella and kiosk"
-      }
-    },
-    {
-      "id": "wall-painting",
-      "title": "Wall Painting & Digital Wall Print",
+      "id": "rural-marketing",
+      "title": "Rural Marketing",
       "line": "Where science fuses with art.",
-      "body": "Our specialisation: wall painting, high-rise wall painting, digital wall print and shutter branding, executed PAN India with accurate artwork reproduction, geo-tagged proof and systematic reporting.",
+      "body": "Our specialisation: wall painting, digital wall print and shutter branding, executed PAN India with accurate artwork reproduction, geo-tagged proof and systematic reporting.",
       "points": [
         "35 million sq ft of wall painting executed for various brands",
         "Stencil-based, accurate reproduction of the approved artwork",
@@ -172,11 +147,29 @@
         "Corrections wherever required within 7 days"
       ],
       "photo": {
-        "src": "wall-painting-13",
-        "url": "/work/wall-painting-13.webp",
-        "urlSm": "/work/wall-painting-13-sm.webp",
-        "alt": "High-rise wall painting for a cement brand"
-      }
+        "src": "wall-painting-09",
+        "url": "/work/wall-painting-09.webp",
+        "urlSm": "/work/wall-painting-09-sm.webp",
+        "alt": "Hand-painted brand wall in a rural market"
+      },
+      "subs": [
+        {
+          "title": "Pan India Wall Painting",
+          "body": ""
+        },
+        {
+          "title": "Digital Wall Prints",
+          "body": ""
+        },
+        {
+          "title": "Rural Fairs",
+          "body": ""
+        },
+        {
+          "title": "Mobile Van Campaigns",
+          "body": ""
+        }
+      ]
     }
   ],
   "faqs": [
@@ -207,81 +200,40 @@
   ],
   "categories": [
     {
-      "key": "signages",
-      "label": "Signages",
-      "intro": "Facade signage in ACP with box letters, backlit fabric signage and shutter branding that make outlets visible from the street.",
+      "key": "retail-branding",
+      "label": "Retail Branding",
+      "intro": "In-store branding, visual merchandising, and point-of-sale solutions to create impactful customer experiences.",
       "lead": "signages-03"
     },
     {
-      "key": "in-store",
-      "label": "In-store Branding",
-      "intro": "Counter and counter-top branding, sunboard and vinyl graphics that carry the brand to the point of purchase.",
-      "lead": "in-store-01"
+      "key": "ooh-advertising",
+      "label": "OOH Advertising",
+      "intro": "High-visibility outdoor campaigns that drive recall and reach targeted audiences effectively.",
+      "lead": "wall-painting-15"
     },
     {
-      "key": "fixtures",
-      "label": "Fixtures & Fit-outs",
-      "intro": "Island fixtures, display walls, complete store fixtures and shop-in-shop systems built for high-traffic retail.",
-      "lead": "fixtures-01"
-    },
-    {
-      "key": "visual-branding",
-      "label": "Visual Branding",
-      "intro": "Backlit displays, window and wall graphics and standees that bring campaigns into the store.",
-      "lead": "visual-branding-02"
-    },
-    {
-      "key": "activations",
-      "label": "Dealer Meets & Activations",
-      "intro": "Dealer meets and on-ground activations, including in rural and semi-urban markets.",
-      "lead": "activations-01"
-    },
-    {
-      "key": "exhibitions",
-      "label": "Exhibitions",
-      "intro": "Exhibition stalls taken from 3D design rendition through fabrication to on-site build.",
+      "key": "activation-events-exhibitions",
+      "label": "Activation, Events & Exhibitions",
+      "intro": "End-to-end planning and execution of corporate events, dealer meets, product launches, trade shows, and exhibitions that leave lasting impressions.",
       "lead": "exhibitions-08"
     },
     {
-      "key": "promotional",
-      "label": "Promotional Units",
-      "intro": "Counter display units, branded umbrellas, kiosks and character cut-outs.",
-      "lead": "promotional-02"
-    },
-    {
-      "key": "wall-painting",
-      "label": "Wall Painting",
-      "intro": "Wall painting, high-rise walls and digital wall print, reproduced accurately from the approved artwork, PAN India.",
-      "lead": "wall-painting-13"
+      "key": "rural-marketing",
+      "label": "Rural Marketing",
+      "intro": "Pan India Wall Painting, Digital Wall Prints, Rural Fairs, Mobile Van Campaigns.",
+      "lead": "wall-painting-09"
     }
   ],
   "photos": [
-    {
-      "src": "signages-01",
-      "url": "/work/signages-01.webp",
-      "urlSm": "/work/signages-01-sm.webp",
-      "w": 1600,
-      "h": 1200,
-      "cat": "signages",
-      "caption": "Facade signage – ACP with box letters"
-    },
-    {
-      "src": "signages-02",
-      "url": "/work/signages-02.webp",
-      "urlSm": "/work/signages-02-sm.webp",
-      "w": 1600,
-      "h": 1200,
-      "cat": "signages",
-      "caption": "Facade signage – ACP with box letters"
-    },
     {
       "src": "signages-03",
       "url": "/work/signages-03.webp",
       "urlSm": "/work/signages-03-sm.webp",
       "w": 1600,
       "h": 1200,
-      "cat": "signages",
-      "caption": "Facade signage – ACP with box letters"
+      "cat": "retail-branding",
+      "caption": "Facade signage – ACP with box letters",
+      "tag": "Signages"
     },
     {
       "src": "signages-04",
@@ -289,17 +241,9 @@
       "urlSm": "/work/signages-04-sm.webp",
       "w": 1600,
       "h": 1200,
-      "cat": "signages",
-      "caption": "Facade signage – ACP with box letters"
-    },
-    {
-      "src": "signages-05",
-      "url": "/work/signages-05.webp",
-      "urlSm": "/work/signages-05-sm.webp",
-      "w": 1100,
-      "h": 770,
-      "cat": "signages",
-      "caption": "Backlit signage with printed fabric – Century Mattress"
+      "cat": "retail-branding",
+      "caption": "Facade signage – ACP with box letters",
+      "tag": "Signages"
     },
     {
       "src": "signages-06",
@@ -307,8 +251,9 @@
       "urlSm": "/work/signages-06-sm.webp",
       "w": 1041,
       "h": 780,
-      "cat": "signages",
-      "caption": "Backlit signage with printed fabric – Century Mattress"
+      "cat": "retail-branding",
+      "caption": "Backlit signage with printed fabric – Century Mattress",
+      "tag": "Signages"
     },
     {
       "src": "signages-07",
@@ -316,8 +261,9 @@
       "urlSm": "/work/signages-07-sm.webp",
       "w": 1040,
       "h": 780,
-      "cat": "signages",
-      "caption": "Shop signage"
+      "cat": "retail-branding",
+      "caption": "Shop signage",
+      "tag": "Signages"
     },
     {
       "src": "signages-08",
@@ -325,8 +271,9 @@
       "urlSm": "/work/signages-08-sm.webp",
       "w": 1280,
       "h": 960,
-      "cat": "signages",
-      "caption": "Shop branding with digital print on shutter"
+      "cat": "retail-branding",
+      "caption": "Shop branding with digital print on shutter",
+      "tag": "Signages"
     },
     {
       "src": "in-store-01",
@@ -334,17 +281,9 @@
       "urlSm": "/work/in-store-01-sm.webp",
       "w": 1280,
       "h": 720,
-      "cat": "in-store",
-      "caption": "Counter branding – sunboard with printed eco-solvent vinyl – HPCL"
-    },
-    {
-      "src": "in-store-02",
-      "url": "/work/in-store-02.webp",
-      "urlSm": "/work/in-store-02-sm.webp",
-      "w": 780,
-      "h": 1040,
-      "cat": "in-store",
-      "caption": "Counter-top branding – toughened glass with vinyl – HPCL"
+      "cat": "retail-branding",
+      "caption": "Counter branding – sunboard with printed eco-solvent vinyl – HPCL",
+      "tag": "In-store Branding"
     },
     {
       "src": "in-store-03",
@@ -352,8 +291,9 @@
       "urlSm": "/work/in-store-03-sm.webp",
       "w": 1078,
       "h": 810,
-      "cat": "in-store",
-      "caption": "Sunboard with printed eco-solvent vinyl – Century Mattress"
+      "cat": "retail-branding",
+      "caption": "Sunboard with printed eco-solvent vinyl – Century Mattress",
+      "tag": "In-store Branding"
     },
     {
       "src": "in-store-04",
@@ -361,8 +301,9 @@
       "urlSm": "/work/in-store-04-sm.webp",
       "w": 1100,
       "h": 572,
-      "cat": "in-store",
-      "caption": "Sunboard with printed eco-solvent vinyl – Century Mattress"
+      "cat": "retail-branding",
+      "caption": "Sunboard with printed eco-solvent vinyl – Century Mattress",
+      "tag": "In-store Branding"
     },
     {
       "src": "in-store-05",
@@ -370,8 +311,9 @@
       "urlSm": "/work/in-store-05-sm.webp",
       "w": 329,
       "h": 247,
-      "cat": "in-store",
-      "caption": ""
+      "cat": "retail-branding",
+      "caption": "",
+      "tag": "In-store Branding"
     },
     {
       "src": "in-store-06",
@@ -379,8 +321,9 @@
       "urlSm": "/work/in-store-06-sm.webp",
       "w": 298,
       "h": 225,
-      "cat": "in-store",
-      "caption": ""
+      "cat": "retail-branding",
+      "caption": "",
+      "tag": "In-store Branding"
     },
     {
       "src": "fixtures-01",
@@ -388,17 +331,9 @@
       "urlSm": "/work/fixtures-01-sm.webp",
       "w": 1406,
       "h": 900,
-      "cat": "fixtures",
-      "caption": "Island fixtures for Navyasa by Liva – wood and metal display for contemporary sarees"
-    },
-    {
-      "src": "fixtures-02",
-      "url": "/work/fixtures-02.webp",
-      "urlSm": "/work/fixtures-02-sm.webp",
-      "w": 1167,
-      "h": 746,
-      "cat": "fixtures",
-      "caption": "Display wall for ColourPlus at a multi-brand large-format store"
+      "cat": "retail-branding",
+      "caption": "Island fixtures for Navyasa by Liva – wood and metal display for contemporary sarees",
+      "tag": "Fixtures & Fit-outs"
     },
     {
       "src": "fixtures-03",
@@ -406,8 +341,9 @@
       "urlSm": "/work/fixtures-03-sm.webp",
       "w": 1280,
       "h": 720,
-      "cat": "fixtures",
-      "caption": "Display wall for ColourPlus at a multi-brand large-format store"
+      "cat": "retail-branding",
+      "caption": "Display wall for ColourPlus at a multi-brand large-format store",
+      "tag": "Fixtures & Fit-outs"
     },
     {
       "src": "fixtures-04",
@@ -415,26 +351,9 @@
       "urlSm": "/work/fixtures-04-sm.webp",
       "w": 1243,
       "h": 934,
-      "cat": "fixtures",
-      "caption": "Complete store fixtures"
-    },
-    {
-      "src": "fixtures-05",
-      "url": "/work/fixtures-05.webp",
-      "urlSm": "/work/fixtures-05-sm.webp",
-      "w": 1243,
-      "h": 892,
-      "cat": "fixtures",
-      "caption": "Complete store fixtures"
-    },
-    {
-      "src": "fixtures-06",
-      "url": "/work/fixtures-06.webp",
-      "urlSm": "/work/fixtures-06-sm.webp",
-      "w": 559,
-      "h": 746,
-      "cat": "fixtures",
-      "caption": "Shop-in-shop fixtures – modular wall bays and gondolas"
+      "cat": "retail-branding",
+      "caption": "Complete store fixtures",
+      "tag": "Fixtures & Fit-outs"
     },
     {
       "src": "fixtures-07",
@@ -442,8 +361,9 @@
       "urlSm": "/work/fixtures-07-sm.webp",
       "w": 1280,
       "h": 678,
-      "cat": "fixtures",
-      "caption": "Shop-in-shop fixtures – modular wall bays and gondolas"
+      "cat": "retail-branding",
+      "caption": "Shop-in-shop fixtures – modular wall bays and gondolas",
+      "tag": "Fixtures & Fit-outs"
     },
     {
       "src": "fixtures-08",
@@ -451,17 +371,9 @@
       "urlSm": "/work/fixtures-08-sm.webp",
       "w": 560,
       "h": 746,
-      "cat": "fixtures",
-      "caption": "Shop-in-shop fixtures – modular wall bays and gondolas"
-    },
-    {
-      "src": "visual-branding-01",
-      "url": "/work/visual-branding-01.webp",
-      "urlSm": "/work/visual-branding-01-sm.webp",
-      "w": 463,
-      "h": 1280,
-      "cat": "visual-branding",
-      "caption": ""
+      "cat": "retail-branding",
+      "caption": "Shop-in-shop fixtures – modular wall bays and gondolas",
+      "tag": "Fixtures & Fit-outs"
     },
     {
       "src": "visual-branding-02",
@@ -469,26 +381,9 @@
       "urlSm": "/work/visual-branding-02-sm.webp",
       "w": 919,
       "h": 457,
-      "cat": "visual-branding",
-      "caption": ""
-    },
-    {
-      "src": "visual-branding-03",
-      "url": "/work/visual-branding-03.webp",
-      "urlSm": "/work/visual-branding-03-sm.webp",
-      "w": 539,
-      "h": 488,
-      "cat": "visual-branding",
-      "caption": ""
-    },
-    {
-      "src": "visual-branding-04",
-      "url": "/work/visual-branding-04.webp",
-      "urlSm": "/work/visual-branding-04-sm.webp",
-      "w": 896,
-      "h": 454,
-      "cat": "visual-branding",
-      "caption": ""
+      "cat": "retail-branding",
+      "caption": "",
+      "tag": "Visual Branding"
     },
     {
       "src": "visual-branding-05",
@@ -496,8 +391,9 @@
       "urlSm": "/work/visual-branding-05-sm.webp",
       "w": 295,
       "h": 453,
-      "cat": "visual-branding",
-      "caption": ""
+      "cat": "retail-branding",
+      "caption": "",
+      "tag": "Visual Branding"
     },
     {
       "src": "visual-branding-06",
@@ -505,8 +401,9 @@
       "urlSm": "/work/visual-branding-06-sm.webp",
       "w": 468,
       "h": 624,
-      "cat": "visual-branding",
-      "caption": ""
+      "cat": "retail-branding",
+      "caption": "",
+      "tag": "Visual Branding"
     },
     {
       "src": "visual-branding-07",
@@ -514,143 +411,9 @@
       "urlSm": "/work/visual-branding-07-sm.webp",
       "w": 276,
       "h": 483,
-      "cat": "visual-branding",
-      "caption": ""
-    },
-    {
-      "src": "activations-01",
-      "url": "/work/activations-01.webp",
-      "urlSm": "/work/activations-01-sm.webp",
-      "w": 1600,
-      "h": 1200,
-      "cat": "activations",
-      "caption": "Dealer meet"
-    },
-    {
-      "src": "activations-02",
-      "url": "/work/activations-02.webp",
-      "urlSm": "/work/activations-02-sm.webp",
-      "w": 967,
-      "h": 1288,
-      "cat": "activations",
-      "caption": "Dealer meet"
-    },
-    {
-      "src": "activations-03",
-      "url": "/work/activations-03.webp",
-      "urlSm": "/work/activations-03-sm.webp",
-      "w": 1280,
-      "h": 960,
-      "cat": "activations",
-      "caption": ""
-    },
-    {
-      "src": "activations-04",
-      "url": "/work/activations-04.webp",
-      "urlSm": "/work/activations-04-sm.webp",
-      "w": 1280,
-      "h": 960,
-      "cat": "activations",
-      "caption": ""
-    },
-    {
-      "src": "exhibitions-01",
-      "url": "/work/exhibitions-01.webp",
-      "urlSm": "/work/exhibitions-01-sm.webp",
-      "w": 1280,
-      "h": 720,
-      "cat": "exhibitions",
-      "caption": "Design rendition – exhibition stall"
-    },
-    {
-      "src": "exhibitions-02",
-      "url": "/work/exhibitions-02.webp",
-      "urlSm": "/work/exhibitions-02-sm.webp",
-      "w": 1280,
-      "h": 720,
-      "cat": "exhibitions",
-      "caption": "Design rendition – exhibition stall"
-    },
-    {
-      "src": "exhibitions-03",
-      "url": "/work/exhibitions-03.webp",
-      "urlSm": "/work/exhibitions-03-sm.webp",
-      "w": 1040,
-      "h": 571,
-      "cat": "exhibitions",
-      "caption": "Design rendition & implementation – exhibition stall"
-    },
-    {
-      "src": "exhibitions-04",
-      "url": "/work/exhibitions-04.webp",
-      "urlSm": "/work/exhibitions-04-sm.webp",
-      "w": 1038,
-      "h": 572,
-      "cat": "exhibitions",
-      "caption": "Design rendition & implementation – exhibition stall"
-    },
-    {
-      "src": "exhibitions-05",
-      "url": "/work/exhibitions-05.webp",
-      "urlSm": "/work/exhibitions-05-sm.webp",
-      "w": 1280,
-      "h": 720,
-      "cat": "exhibitions",
-      "caption": "Exhibition branding"
-    },
-    {
-      "src": "exhibitions-06",
-      "url": "/work/exhibitions-06.webp",
-      "urlSm": "/work/exhibitions-06-sm.webp",
-      "w": 1280,
-      "h": 853,
-      "cat": "exhibitions",
-      "caption": ""
-    },
-    {
-      "src": "exhibitions-07",
-      "url": "/work/exhibitions-07.webp",
-      "urlSm": "/work/exhibitions-07-sm.webp",
-      "w": 1280,
-      "h": 960,
-      "cat": "exhibitions",
-      "caption": ""
-    },
-    {
-      "src": "exhibitions-08",
-      "url": "/work/exhibitions-08.webp",
-      "urlSm": "/work/exhibitions-08-sm.webp",
-      "w": 1280,
-      "h": 853,
-      "cat": "exhibitions",
-      "caption": ""
-    },
-    {
-      "src": "exhibitions-09",
-      "url": "/work/exhibitions-09.webp",
-      "urlSm": "/work/exhibitions-09-sm.webp",
-      "w": 1280,
-      "h": 960,
-      "cat": "exhibitions",
-      "caption": ""
-    },
-    {
-      "src": "exhibitions-10",
-      "url": "/work/exhibitions-10.webp",
-      "urlSm": "/work/exhibitions-10-sm.webp",
-      "w": 1067,
-      "h": 800,
-      "cat": "exhibitions",
-      "caption": ""
-    },
-    {
-      "src": "exhibitions-11",
-      "url": "/work/exhibitions-11.webp",
-      "urlSm": "/work/exhibitions-11-sm.webp",
-      "w": 1040,
-      "h": 780,
-      "cat": "exhibitions",
-      "caption": ""
+      "cat": "retail-branding",
+      "caption": "",
+      "tag": "Visual Branding"
     },
     {
       "src": "promotional-01",
@@ -658,8 +421,9 @@
       "urlSm": "/work/promotional-01-sm.webp",
       "w": 811,
       "h": 1082,
-      "cat": "promotional",
-      "caption": ""
+      "cat": "retail-branding",
+      "caption": "",
+      "tag": "Promotional Units"
     },
     {
       "src": "promotional-02",
@@ -667,8 +431,9 @@
       "urlSm": "/work/promotional-02-sm.webp",
       "w": 750,
       "h": 1000,
-      "cat": "promotional",
-      "caption": ""
+      "cat": "retail-branding",
+      "caption": "",
+      "tag": "Promotional Units"
     },
     {
       "src": "promotional-03",
@@ -676,116 +441,9 @@
       "urlSm": "/work/promotional-03-sm.webp",
       "w": 817,
       "h": 1090,
-      "cat": "promotional",
-      "caption": ""
-    },
-    {
-      "src": "wall-painting-01",
-      "url": "/work/wall-painting-01.webp",
-      "urlSm": "/work/wall-painting-01-sm.webp",
-      "w": 1600,
-      "h": 684,
-      "cat": "wall-painting",
-      "caption": ""
-    },
-    {
-      "src": "wall-painting-02",
-      "url": "/work/wall-painting-02.webp",
-      "urlSm": "/work/wall-painting-02-sm.webp",
-      "w": 974,
-      "h": 576,
-      "cat": "wall-painting",
-      "caption": "Wall painting – artwork reproduction"
-    },
-    {
-      "src": "wall-painting-03",
-      "url": "/work/wall-painting-03.webp",
-      "urlSm": "/work/wall-painting-03-sm.webp",
-      "w": 1377,
-      "h": 730,
-      "cat": "wall-painting",
-      "caption": "Wall painting – artwork reproduction"
-    },
-    {
-      "src": "wall-painting-04",
-      "url": "/work/wall-painting-04.webp",
-      "urlSm": "/work/wall-painting-04-sm.webp",
-      "w": 722,
-      "h": 520,
-      "cat": "wall-painting",
-      "caption": "Wall painting – artwork reproduction"
-    },
-    {
-      "src": "wall-painting-05",
-      "url": "/work/wall-painting-05.webp",
-      "urlSm": "/work/wall-painting-05-sm.webp",
-      "w": 1017,
-      "h": 762,
-      "cat": "wall-painting",
-      "caption": "Wall painting – artwork reproduction"
-    },
-    {
-      "src": "wall-painting-06",
-      "url": "/work/wall-painting-06.webp",
-      "urlSm": "/work/wall-painting-06-sm.webp",
-      "w": 1298,
-      "h": 730,
-      "cat": "wall-painting",
-      "caption": "Wall painting – artwork reproduction"
-    },
-    {
-      "src": "wall-painting-07",
-      "url": "/work/wall-painting-07.webp",
-      "urlSm": "/work/wall-painting-07-sm.webp",
-      "w": 1298,
-      "h": 730,
-      "cat": "wall-painting",
-      "caption": "Wall painting – artwork reproduction"
-    },
-    {
-      "src": "wall-painting-08",
-      "url": "/work/wall-painting-08.webp",
-      "urlSm": "/work/wall-painting-08-sm.webp",
-      "w": 1152,
-      "h": 576,
-      "cat": "wall-painting",
-      "caption": "Wall painting – artwork reproduction"
-    },
-    {
-      "src": "wall-painting-09",
-      "url": "/work/wall-painting-09.webp",
-      "urlSm": "/work/wall-painting-09-sm.webp",
-      "w": 699,
-      "h": 426,
-      "cat": "wall-painting",
-      "caption": "Digital wall print"
-    },
-    {
-      "src": "wall-painting-10",
-      "url": "/work/wall-painting-10.webp",
-      "urlSm": "/work/wall-painting-10-sm.webp",
-      "w": 680,
-      "h": 417,
-      "cat": "wall-painting",
-      "caption": "Digital wall print"
-    },
-    {
-      "src": "wall-painting-11",
-      "url": "/work/wall-painting-11.webp",
-      "urlSm": "/work/wall-painting-11-sm.webp",
-      "w": 319,
-      "h": 504,
-      "cat": "wall-painting",
-      "caption": "Digital wall print"
-    },
-    {
-      "src": "wall-painting-12",
-      "url": "/work/wall-painting-12.webp",
-      "urlSm": "/work/wall-painting-12-sm.webp",
-      "w": 328,
-      "h": 504,
-      "cat": "wall-painting",
-      "caption": "Digital wall print"
+      "cat": "retail-branding",
+      "caption": "",
+      "tag": "Promotional Units"
     },
     {
       "src": "wall-painting-13",
@@ -793,17 +451,9 @@
       "urlSm": "/work/wall-painting-13-sm.webp",
       "w": 1600,
       "h": 927,
-      "cat": "wall-painting",
-      "caption": "High-rise wall painting"
-    },
-    {
-      "src": "wall-painting-14",
-      "url": "/work/wall-painting-14.webp",
-      "urlSm": "/work/wall-painting-14-sm.webp",
-      "w": 1202,
-      "h": 585,
-      "cat": "wall-painting",
-      "caption": ""
+      "cat": "ooh-advertising",
+      "caption": "High-rise wall painting",
+      "tag": "High-Rise Wall Painting"
     },
     {
       "src": "wall-painting-15",
@@ -811,8 +461,179 @@
       "urlSm": "/work/wall-painting-15-sm.webp",
       "w": 1062,
       "h": 569,
-      "cat": "wall-painting",
-      "caption": ""
+      "cat": "ooh-advertising",
+      "caption": "",
+      "tag": "High-Rise Wall Painting"
+    },
+    {
+      "src": "activations-01",
+      "url": "/work/activations-01.webp",
+      "urlSm": "/work/activations-01-sm.webp",
+      "w": 1600,
+      "h": 1200,
+      "cat": "activation-events-exhibitions",
+      "caption": "Dealer meet",
+      "tag": "Dealer Meets & Activations"
+    },
+    {
+      "src": "activations-02",
+      "url": "/work/activations-02.webp",
+      "urlSm": "/work/activations-02-sm.webp",
+      "w": 967,
+      "h": 1288,
+      "cat": "activation-events-exhibitions",
+      "caption": "Dealer meet",
+      "tag": "Dealer Meets & Activations"
+    },
+    {
+      "src": "activations-03",
+      "url": "/work/activations-03.webp",
+      "urlSm": "/work/activations-03-sm.webp",
+      "w": 1280,
+      "h": 960,
+      "cat": "activation-events-exhibitions",
+      "caption": "",
+      "tag": "Dealer Meets & Activations"
+    },
+    {
+      "src": "exhibitions-03",
+      "url": "/work/exhibitions-03.webp",
+      "urlSm": "/work/exhibitions-03-sm.webp",
+      "w": 1040,
+      "h": 571,
+      "cat": "activation-events-exhibitions",
+      "caption": "Design rendition & implementation – exhibition stall",
+      "tag": "Exhibitions"
+    },
+    {
+      "src": "exhibitions-05",
+      "url": "/work/exhibitions-05.webp",
+      "urlSm": "/work/exhibitions-05-sm.webp",
+      "w": 1280,
+      "h": 720,
+      "cat": "activation-events-exhibitions",
+      "caption": "Exhibition branding",
+      "tag": "Exhibitions"
+    },
+    {
+      "src": "exhibitions-06",
+      "url": "/work/exhibitions-06.webp",
+      "urlSm": "/work/exhibitions-06-sm.webp",
+      "w": 1280,
+      "h": 853,
+      "cat": "activation-events-exhibitions",
+      "caption": "",
+      "tag": "Exhibitions"
+    },
+    {
+      "src": "exhibitions-07",
+      "url": "/work/exhibitions-07.webp",
+      "urlSm": "/work/exhibitions-07-sm.webp",
+      "w": 1280,
+      "h": 960,
+      "cat": "activation-events-exhibitions",
+      "caption": "",
+      "tag": "Exhibitions"
+    },
+    {
+      "src": "exhibitions-08",
+      "url": "/work/exhibitions-08.webp",
+      "urlSm": "/work/exhibitions-08-sm.webp",
+      "w": 1280,
+      "h": 853,
+      "cat": "activation-events-exhibitions",
+      "caption": "",
+      "tag": "Exhibitions"
+    },
+    {
+      "src": "exhibitions-09",
+      "url": "/work/exhibitions-09.webp",
+      "urlSm": "/work/exhibitions-09-sm.webp",
+      "w": 1280,
+      "h": 960,
+      "cat": "activation-events-exhibitions",
+      "caption": "",
+      "tag": "Exhibitions"
+    },
+    {
+      "src": "exhibitions-11",
+      "url": "/work/exhibitions-11.webp",
+      "urlSm": "/work/exhibitions-11-sm.webp",
+      "w": 1040,
+      "h": 780,
+      "cat": "activation-events-exhibitions",
+      "caption": "",
+      "tag": "Exhibitions"
+    },
+    {
+      "src": "wall-painting-01",
+      "url": "/work/wall-painting-01.webp",
+      "urlSm": "/work/wall-painting-01-sm.webp",
+      "w": 1600,
+      "h": 684,
+      "cat": "rural-marketing",
+      "caption": "",
+      "tag": "Wall Painting"
+    },
+    {
+      "src": "wall-painting-02",
+      "url": "/work/wall-painting-02.webp",
+      "urlSm": "/work/wall-painting-02-sm.webp",
+      "w": 974,
+      "h": 576,
+      "cat": "rural-marketing",
+      "caption": "Wall painting – artwork reproduction",
+      "tag": "Wall Painting"
+    },
+    {
+      "src": "wall-painting-03",
+      "url": "/work/wall-painting-03.webp",
+      "urlSm": "/work/wall-painting-03-sm.webp",
+      "w": 1377,
+      "h": 730,
+      "cat": "rural-marketing",
+      "caption": "Wall painting – artwork reproduction",
+      "tag": "Wall Painting"
+    },
+    {
+      "src": "wall-painting-07",
+      "url": "/work/wall-painting-07.webp",
+      "urlSm": "/work/wall-painting-07-sm.webp",
+      "w": 1298,
+      "h": 730,
+      "cat": "rural-marketing",
+      "caption": "Wall painting – artwork reproduction",
+      "tag": "Wall Painting"
+    },
+    {
+      "src": "wall-painting-08",
+      "url": "/work/wall-painting-08.webp",
+      "urlSm": "/work/wall-painting-08-sm.webp",
+      "w": 1152,
+      "h": 576,
+      "cat": "rural-marketing",
+      "caption": "Wall painting – artwork reproduction",
+      "tag": "Wall Painting"
+    },
+    {
+      "src": "wall-painting-09",
+      "url": "/work/wall-painting-09.webp",
+      "urlSm": "/work/wall-painting-09-sm.webp",
+      "w": 699,
+      "h": 426,
+      "cat": "rural-marketing",
+      "caption": "Digital wall print",
+      "tag": "Wall Painting"
+    },
+    {
+      "src": "wall-painting-11",
+      "url": "/work/wall-painting-11.webp",
+      "urlSm": "/work/wall-painting-11-sm.webp",
+      "w": 319,
+      "h": 504,
+      "cat": "rural-marketing",
+      "caption": "Digital wall print",
+      "tag": "Wall Painting"
     }
   ],
   "clients": [
@@ -906,6 +727,13 @@
       "url": "/clients/strata.webp",
       "w": 400,
       "h": 210
+    },
+    {
+      "name": "GP Petroleums",
+      "src": "gp-petroleums",
+      "url": "/clients/gp-petroleums.png",
+      "w": 170,
+      "h": 41
     }
   ],
   "testimonials": [
@@ -919,24 +747,37 @@
         "w": 225,
         "h": 225,
         "alt": "Nerolac"
-      }
+      },
+      "highlights": [
+        "ownership, commitment and willingness to go the extra mile",
+        "delivered on time"
+      ]
     },
     {
       "quote": "Our association with Alphabets Marketing Solutions has been extremely satisfying. Their team demonstrates excellent coordination, dedication and a strong sense of responsibility at every stage. What we value most is their ability to understand the requirements and ensure smooth, hassle-free execution. They consistently deliver quality work with great attention to detail and timely completion. Truly a dependable partner who believes in taking ownership and getting things done right!",
       "name": "Mayur Pisat",
       "role": "GM – Purchase",
       "company": "GP Petroleums Ltd.",
-      "logo": null
+      "logo": {
+        "url": "/clients/gp-petroleums.png",
+        "w": 170,
+        "h": 41,
+        "alt": "GP Petroleums"
+      },
+      "highlights": [
+        "excellent coordination, dedication and a strong sense of responsibility",
+        "smooth, hassle-free execution"
+      ]
     }
   ],
   "featured": [
-    "fixtures-01",
-    "signages-05",
+    "fixtures-03",
+    "signages-08",
     "exhibitions-03",
     "wall-painting-13",
     "in-store-01",
     "activations-01",
-    "fixtures-02",
+    "fixtures-01",
     "visual-branding-02",
     "exhibitions-08",
     "promotional-01",

@@ -14,7 +14,7 @@ export default function Footer() {
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 py-10 text-[15px] text-mute sm:py-12 md:grid-cols-[1.5fr_1fr_1.3fr_1.4fr]">
           <div className="col-span-2 md:col-span-1">
             <Logo />
-            <p className="mt-5 max-w-xs leading-relaxed">{company.tagline} Retail branding, BTL activations, exhibitions and wall painting, executed PAN India.</p>
+            <p className="mt-5 max-w-xs leading-relaxed">{company.tagline} Retail branding, OOH, activations, events, exhibitions and rural marketing, executed PAN India.</p>
           </div>
           <div>
             <h2 className="font-display text-sm font-semibold text-ink">Explore</h2>

@@ -47,7 +47,7 @@ export default function Hero() {
           className="fade-in-up inline-flex items-center gap-2.5 rounded-2xl border border-line bg-panel/60 px-3.5 py-1.5 text-[12.5px] leading-snug text-mute backdrop-blur sm:rounded-full sm:px-4 sm:text-sm"
         >
           <span className="relative flex h-2 w-2 shrink-0" aria-hidden="true"><span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-sun opacity-60" /><span className="relative h-2 w-2 rounded-full bg-sun" /></span>
-          <span>Retail branding · BTL activations · Exhibitions · Rural marketing</span>
+          <span><strong className="font-semibold text-ink">The Brand Architect</strong> · Retail · OOH · Activations · Rural</span>
         </p>
 
         <div className="mt-6 grid gap-8 sm:mt-7 sm:gap-10 lg:grid-cols-[1fr_340px] lg:items-end">

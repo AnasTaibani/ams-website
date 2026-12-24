@@ -2,21 +2,21 @@ import type { Metadata } from "next";
 import { Check } from "lucide-react";
 import { Container, CtaBand, PageHero } from "@/components/ui/layout";
 import { FadeUp, RevealImage, Stagger, StaggerItem } from "@/components/motion";
-import { serviceIcons } from "@/components/icons";
+import { iconFor } from "@/components/icons";
 import Button from "@/components/Button";
 import { img, services } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Retail design, material consultation and fabrication, signages, in-store branding, fixtures, visual branding, dealer meets and BTL activations, exhibitions, promotional units and wall painting.",
+  description: "Retail Branding, OOH Advertising, Activation, Events & Exhibitions, and Rural Marketing, from Alphabets Marketing Solutions, The Brand Architect.",
 };
 
 export default function Services() {
   return (
     <>
       <PageHero
-        kicker="Services"
-        title={["Everything your brand", "needs at retail,", "under one roof."]}
+        kicker="Services · The Brand Architect"
+        title={["Four ways we", "build your brand."]}
         intro="From strategy and design to fabrication, installation and PAN India roll-out, we handle each step in-house, so every touchpoint looks the way your brand intended."
         photo="exhibitions-11"
         alt="Exhibition stall designed and built by AMS"
@@ -34,7 +34,7 @@ export default function Services() {
 
       <div className="space-y-3 py-6">
         {services.map((s, i) => {
-          const Icon = serviceIcons[s.id];
+          const Icon = iconFor(s.id);
           const flip = i % 2 === 1;
           return (
             <section key={s.id} id={s.id} aria-labelledby={`t-${s.id}`} className={`scroll-mt-32 py-14 sm:py-20 ${flip ? "mx-2 rounded-[28px] bg-off sm:mx-4 sm:rounded-[40px]" : ""}`}>
@@ -50,7 +50,7 @@ export default function Services() {
                   <h2 id={`t-${s.id}`} className="mt-3 text-[30px] font-bold leading-[1.05] sm:text-[42px]">{s.title}</h2>
                   <p className="mt-3 text-[17px] font-medium text-sun">{s.line}</p>
                   <p className="mt-5 text-[17px] leading-relaxed text-mute">{s.body}</p>
-                  {s.points && (
+                  {s.points && s.points.length > 0 && (
                     <Stagger as="ul" className="mt-6 space-y-3 text-[16px]" gap={0.07}>
                       {s.points.map((p) => (
                         <StaggerItem as="li" key={p} className="flex gap-3">
@@ -63,6 +63,28 @@ export default function Services() {
                   <div className="mt-8"><Button href="/contact/" variant="ghost">Discuss your project</Button></div>
                 </FadeUp>
               </Container>
+              {s.subs.length > 0 && (
+                <Container className="mt-12 sm:mt-16">
+                  <p className="mb-5 text-[13px] font-semibold uppercase tracking-[0.16em] text-mute">What&apos;s included in {s.title}</p>
+                  <Stagger as="ul" className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3" gap={0.05}>
+                    {s.subs.map((sub) => (
+                      <StaggerItem
+                        as="li"
+                        key={sub.title}
+                        className={`group rounded-[20px] border border-line p-5 transition-[border-color,transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:border-violet/40 hover:shadow-[0_18px_36px_-24px_rgba(118,88,232,.6)] sm:p-6 ${flip ? "bg-white" : "bg-off"} ${sub.body ? "" : "flex items-center"}`}
+                      >
+                        <div className="flex items-start gap-3">
+                          <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-gradient-to-br from-violet to-lavender" aria-hidden="true" />
+                          <div>
+                            <h3 id={sub.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "")} className="scroll-mt-32 text-[17px] font-bold leading-snug">{sub.title}</h3>
+                            {sub.body && <p className="mt-2 text-[15px] leading-relaxed text-mute">{sub.body}</p>}
+                          </div>
+                        </div>
+                      </StaggerItem>
+                    ))}
+                  </Stagger>
+                </Container>
+              )}
             </section>
           );
         })}

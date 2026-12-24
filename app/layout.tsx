@@ -21,11 +21,11 @@ const manrope = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Alphabets Marketing Solutions | Retail Branding, Exhibitions & Wall Painting",
+    default: "Alphabets Marketing Solutions | The Brand Architect",
     template: "%s | Alphabets Marketing Solutions",
   },
   description:
-    "Mumbai-based retail branding and marketing agency: retail design, signages, in-store branding, fixtures, exhibitions, BTL activations, rural marketing and PAN India wall painting.",
+    "Alphabets Marketing Solutions, The Brand Architect: Retail Branding, OOH Advertising, Activation, Events & Exhibitions, and Rural Marketing, executed PAN India from Mumbai.",
   openGraph: {
     siteName: company.name,
     type: "website",

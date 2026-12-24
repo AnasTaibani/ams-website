@@ -21,6 +21,23 @@ export const service = defineType({
     defineField({ name: "body", title: "Description", type: "text", rows: 4, validation: (r) => r.required() }),
     defineField({ name: "points", title: "Bullet points", type: "array", of: [defineArrayMember({ type: "string" })] }),
     defineField({
+      name: "subs",
+      title: "Sub-services",
+      description: "Shown under this service. Drag to reorder.",
+      type: "array",
+      of: [
+        defineArrayMember({
+          type: "object",
+          name: "subService",
+          fields: [
+            defineField({ name: "title", title: "Name", type: "string", validation: (r) => r.required() }),
+            defineField({ name: "body", title: "Description (optional)", type: "text", rows: 3 }),
+          ],
+          preview: { select: { title: "title", subtitle: "body" } },
+        }),
+      ],
+    }),
+    defineField({
       name: "photo",
       title: "Photo",
       type: "image",
@@ -65,7 +82,8 @@ export const photo = defineType({
     orderRankField({ type: "photo" }),
     defineField({ name: "image", title: "Photo", description: "JPG or PNG, ideally 1600px wide or more", type: "image", options: { hotspot: true }, validation: (r) => r.required() }),
     defineField({ name: "category", title: "Category", type: "reference", to: [{ type: "category" }], validation: (r) => r.required() }),
-    defineField({ name: "caption", title: "Caption", description: "Optional. Only write what's true for this project; if empty, the category name is shown.", type: "string" }),
+    defineField({ name: "tag", title: "Type of work", description: 'Optional, e.g. "Signages" or "Exhibitions". Shown as a small label.', type: "string" }),
+    defineField({ name: "caption", title: "Caption", description: "Optional. Only write what's true for this project; if empty, the type of work is shown.", type: "string" }),
   ],
   preview: {
     select: { caption: "caption", cat: "category.title", media: "image" },
@@ -99,6 +117,7 @@ export const testimonial = defineType({
     defineField({ name: "name", title: "Person's name", type: "string", validation: (r) => r.required() }),
     defineField({ name: "role", title: "Role / designation", type: "string" }),
     defineField({ name: "company", title: "Company", type: "string" }),
+    defineField({ name: "highlights", title: "Phrases to highlight", description: "Optional. Copy exact phrases from the quote to show them in colour. The wording itself never changes.", type: "array", of: [defineArrayMember({ type: "string" })] }),
     defineField({ name: "client", title: "Company logo", description: "Optional. Pick the company from Client logos to show its logo on the card.", type: "reference", to: [{ type: "client" }] }),
   ],
   preview: { select: { title: "name", subtitle: "company", quote: "quote" }, prepare: ({ title, subtitle, quote }) => ({ title, subtitle: subtitle || (quote ? String(quote).slice(0, 60) + "…" : "") }) },

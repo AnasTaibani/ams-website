@@ -89,3 +89,6 @@ create a Deploy Hook (Settings → Git → Deploy Hooks), put its URL in `studio
 Optional: in sanity.io/manage → API → Webhooks, add the same Deploy Hook URL so every publish rebuilds automatically.
 
 Run `npm run seed` only once: running it again overwrites Studio edits with the content in `content/content.json`.
+
+After a content restructure made in code (e.g. the Dec 2026 move to 4 services / 41 photos), mirror it into Sanity with
+`npx sanity exec scripts/sync-from-content.mjs --with-user-token` (from `studio/`). It replaces the Studio content with `content/content.json`.

@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, LayoutGroup, motion, type PanInfo } from "motion/react";
 import { ChevronLeft, ChevronRight, Maximize2, X } from "lucide-react";
-import { captionFor, categories, chapters, catLabel, img, photos, type CatKey, type Photo } from "@/lib/site";
+import { captionFor, categories, chapters, catLabel, img, photos, tagFor, type CatKey, type Photo } from "@/lib/site";
 import { ease } from "@/components/motion";
 
 type Cat = CatKey | "all";
@@ -50,7 +50,7 @@ function Tile({ p, onOpen, size = "sm", priority = false }: { p: Photo; onOpen: 
       <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy/90 via-indigo/25 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100" />
       <span className="pointer-events-none absolute inset-x-0 bottom-0 flex translate-y-3 items-end justify-between gap-3 p-4 opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100">
         <span>
-          <span className="block text-[12px] font-semibold uppercase tracking-[0.16em] text-lavender">{catLabel(p.cat)}</span>
+          <span className="block text-[12px] font-semibold uppercase tracking-[0.16em] text-lavender">{p.caption ? tagFor(p) : catLabel(p.cat)}</span>
           <span className="mt-1 block text-sm font-medium leading-snug text-white">{captionFor(p)}</span>
         </span>
         <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-lavender text-navy"><Maximize2 size={15} /></span>
@@ -142,7 +142,7 @@ function Lightbox({ list, index, setIndex, onClose }: { list: Photo[]; index: nu
       <div className="px-4 pb-4 pt-4 sm:px-8">
         <AnimatePresence mode="wait">
           <motion.div key={p.src} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.3 }} className="mx-auto max-w-3xl text-center">
-            <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-sun">{catLabel(p.cat)}</p>
+            <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-sun">{catLabel(p.cat)}{p.tag ? ` · ${p.tag}` : ""}</p>
             <p className="mt-1 text-[15px] text-ink sm:text-base">{captionFor(p)}</p>
           </motion.div>
         </AnimatePresence>

@@ -57,7 +57,7 @@ export default function Header() {
                 href={n.href}
                 onMouseEnter={() => setHover(n.href)}
                 aria-current={active(n.href) ? "page" : undefined}
-                className={`relative rounded-full px-4 py-2 text-[15px] font-semibold tracking-[-0.01em] transition-colors ${active(n.href) ? "text-sun" : on ? "text-ink" : "text-ink/75"}`}
+                className={`relative whitespace-nowrap rounded-full px-3 py-2 text-[15px] font-semibold xl:px-4 tracking-[-0.01em] transition-colors ${active(n.href) ? "text-sun" : on ? "text-ink" : "text-ink/75"}`}
               >
                 {on && <motion.span layoutId="nav-pill" className="absolute inset-0 rounded-full bg-soft" transition={{ type: "spring", stiffness: 380, damping: 32 }} />}
                 {active(n.href) && <motion.span layoutId="nav-dot" className="absolute -bottom-1 left-1/2 h-1 w-1 -translate-x-1/2 rounded-full bg-violet" />}
@@ -67,10 +67,10 @@ export default function Header() {
           })}
         </nav>
 
-        <a href={company.phoneHref} className="ml-auto hidden h-10 w-10 items-center justify-center rounded-full border border-line text-ink/80 transition hover:border-violet hover:text-violet sm:inline-flex lg:ml-2" aria-label={`Call ${company.phone}`}>
+        <a href={company.phoneHref} className="ml-auto hidden h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line text-ink/80 transition hover:border-violet hover:text-violet sm:inline-flex lg:ml-2 lg:hidden xl:inline-flex" aria-label={`Call ${company.phone}`}>
           <Phone size={17} />
         </a>
-        <Link href="/contact/" className="group hidden items-center gap-1.5 rounded-full bg-gradient-to-r from-violet to-[#9b6cf0] px-5 py-2.5 text-[15px] font-semibold text-white shadow-[0_10px_24px_-10px_rgba(118,88,232,.8)] transition hover:shadow-[0_14px_30px_-10px_rgba(118,88,232,.9)] sm:inline-flex">
+        <Link href="/contact/" className="group hidden shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-gradient-to-r from-violet to-[#9b6cf0] px-5 py-2.5 text-[15px] font-semibold text-white shadow-[0_10px_24px_-10px_rgba(118,88,232,.8)] transition hover:shadow-[0_14px_30px_-10px_rgba(118,88,232,.9)] sm:inline-flex">
           Get a quote <ArrowUpRight size={17} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
         </Link>
 

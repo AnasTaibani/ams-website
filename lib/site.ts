@@ -35,11 +35,13 @@ export const stats: { value: number; suffix: string; label: string }[] = c.stats
 
 // ---- Gallery ----
 export type CatKey = string;
-export type Photo = { src: string; url: string; urlSm: string; w: number; h: number; cat: CatKey; caption?: string };
+export type Photo = { src: string; url: string; urlSm: string; w: number; h: number; cat: CatKey; tag?: string; caption?: string };
 export const categories: { key: CatKey; label: string }[] = c.categories.map(({ key, label }) => ({ key, label }));
 export const photos: Photo[] = c.photos;
 export const catLabel = (k: CatKey) => categories.find((x) => x.key === k)?.label ?? "";
-export const captionFor = (p: Photo) => p.caption || catLabel(p.cat);
+/** Kind of work shown, e.g. "Signages" within Retail Branding. */
+export const tagFor = (p: Photo) => p.tag || catLabel(p.cat);
+export const captionFor = (p: Photo) => p.caption || tagFor(p);
 /** Find a photo by its original file key (e.g. "signages-03"), whether it came from the local file or the CMS import. */
 export const photoByKey = (key: string) => photos.find((p) => p.src === key || p.src === `photo-${key}`);
 export const chapters: Record<CatKey, { intro: string; lead: string }> = Object.fromEntries(c.categories.map((x) => [x.key, { intro: x.intro, lead: x.lead }]));
@@ -63,8 +65,9 @@ export const img = (src: string, size: "sm" | "lg" = "lg") => {
 export const clients: { name: string; src: string; url: string; w: number; h: number }[] = c.clients;
 
 // ---- Services ----
-export type Service = { id: string; title: string; line: string; body: string; points?: string[]; photo: string; photoAlt: string };
-export const services: Service[] = c.services.map((s) => ({ id: s.id, title: s.title, line: s.line, body: s.body, points: s.points, photo: s.photo.src, photoAlt: s.photo.alt }));
+export type SubService = { title: string; body: string };
+export type Service = { id: string; title: string; line: string; body: string; points?: string[]; photo: string; photoAlt: string; subs: SubService[] };
+export const services: Service[] = c.services.map((s) => ({ id: s.id, title: s.title, line: s.line, body: s.body, points: s.points, photo: s.photo.src, photoAlt: s.photo.alt, subs: (s as { subs?: SubService[] }).subs ?? [] }));
 
 // ---- How we work (fixed copy) ----
 export const process: { t: string; d: string }[] = [
@@ -79,5 +82,5 @@ export const process: { t: string; d: string }[] = [
 // ---- FAQ (answers from the company profile) ----
 export const faqs: { q: string; a: string }[] = c.faqs;
 
-export type Testimonial = { quote: string; name: string; role: string; company: string; logo: { url: string; w: number; h: number; alt: string } | null };
+export type Testimonial = { quote: string; name: string; role: string; company: string; logo: { url: string; w: number; h: number; alt: string } | null; highlights?: string[] };
 export const testimonials: Testimonial[] = c.testimonials as Testimonial[];

@@ -33,7 +33,7 @@ export default function OurWork() {
         <div className="max-w-2xl">
           <Kicker>Full portfolio</Kicker>
           <h2 className="text-[32px] font-bold leading-[1.04] sm:text-[48px]">From shop counters to <span className="text-gradient">high-rise walls.</span></h2>
-          <p className="mt-5 text-[17px] leading-relaxed text-mute">Eight kinds of work, from a single counter to PAN India roll-outs. Pick a category, or open any photograph to browse full screen.</p>
+          <p className="mt-5 text-[17px] leading-relaxed text-mute">Four areas of work, from a single counter to PAN India roll-outs. Pick a service, or open any photograph to browse full screen.</p>
         </div>
       </Container>
       <Container className="mt-8">

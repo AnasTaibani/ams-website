@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import ClientLogos from "@/components/ClientLogos";
-import TestimonialCard from "@/components/TestimonialCard";
+import { Counter, FadeUp, Stagger, StaggerItem } from "@/components/motion";
+import TestimonialSpotlight from "@/components/ui/testimonial-spotlight";
 import { Container, CtaBand, Kicker, PageHero } from "@/components/ui/layout";
-import { FadeUp, Stagger, StaggerItem } from "@/components/motion";
-import { testimonials } from "@/lib/site";
+import { stats, testimonials } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Testimonials",
-  description: "What brands such as Kansai Nerolac and GP Petroleums say about working with Alphabets Marketing Solutions.",
+  description: "What Kansai Nerolac and GP Petroleums say about working with Alphabets Marketing Solutions, The Brand Architect.",
 };
 
 export default function Testimonials() {
@@ -20,21 +20,31 @@ export default function Testimonials() {
       />
 
       {testimonials.length > 0 && (
-        <section className="on-light relative py-16 sm:py-24">
+        <section className="on-light py-16 sm:py-24">
           <Container>
-            <FadeUp className="mb-10 max-w-2xl sm:mb-14">
-              <Kicker>In their words</Kicker>
-              <h2 className="text-[clamp(28px,8.6vw,34px)] font-bold leading-[1.04] sm:text-[48px]">
-                What our clients <span className="text-gradient">say about us.</span>
-              </h2>
+            <FadeUp className="mb-10 flex flex-col gap-4 sm:mb-14 md:flex-row md:items-end md:justify-between">
+              <div className="max-w-2xl">
+                <Kicker>In their words</Kicker>
+                <h2 className="text-[clamp(28px,8.6vw,34px)] font-bold leading-[1.04] sm:text-[48px]">
+                  Brands that trust <span className="text-gradient">the Brand Architect.</span>
+                </h2>
+              </div>
+              <p className="max-w-sm text-[16px] leading-relaxed text-mute">Straight from the marketing and purchase teams we work alongside.</p>
             </FadeUp>
-            <Stagger as="ul" className={`grid items-stretch gap-5 sm:gap-6 ${testimonials.length > 1 ? "lg:grid-cols-2" : "max-w-3xl"}`} gap={0.15}>
-              {testimonials.map((t, i) => (
-                <StaggerItem as="li" key={t.name + t.company} className="h-full">
-                  <TestimonialCard t={t} dark={i % 2 === 1} />
-                </StaggerItem>
-              ))}
-            </Stagger>
+            <FadeUp delay={0.1}>
+              <TestimonialSpotlight items={testimonials} />
+            </FadeUp>
+
+            {stats.length > 0 && (
+              <Stagger className="mt-6 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+                {stats.map((s) => (
+                  <StaggerItem key={s.label} className="rounded-[22px] border border-line bg-off p-5 sm:p-6">
+                    <p className="font-display text-[30px] font-extrabold leading-none text-indigo sm:text-[40px]"><Counter to={s.value} />{s.suffix}</p>
+                    <p className="mt-2 text-[14px] leading-snug text-mute">{s.label}</p>
+                  </StaggerItem>
+                ))}
+              </Stagger>
+            )}
           </Container>
         </section>
       )}
@@ -50,7 +60,7 @@ export default function Testimonials() {
         </Container>
       </section>
 
-      <CtaBand />
+      <CtaBand title="Your brand could be our next story." text="Tell us about your outlets, launch or campaign, and we'll plan it with you." />
     </>
   );
 }

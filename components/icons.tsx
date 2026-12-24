@@ -1,15 +1,10 @@
-import { Boxes, Image as ImageIcon, Layers, Megaphone, Paintbrush, Presentation, ShoppingBag, Signpost, Store, Users, type LucideIcon } from "lucide-react";
+import { Megaphone, Paintbrush, Presentation, Store, type LucideIcon } from "lucide-react";
 
-/** One icon per service id (visual accent only). */
+/** One icon per main service id (visual accent only). */
 export const serviceIcons: Record<string, LucideIcon> = {
-  "retail-design": Store,
-  "material-fabrication": Layers,
-  signages: Signpost,
-  "in-store-branding": ShoppingBag,
-  fixtures: Boxes,
-  "visual-branding": ImageIcon,
-  activations: Users,
-  exhibitions: Presentation,
-  "promotional-units": Megaphone,
-  "wall-painting": Paintbrush,
+  "retail-branding": Store,
+  "ooh-advertising": Megaphone,
+  "activation-events-exhibitions": Presentation,
+  "rural-marketing": Paintbrush,
 };
+export const iconFor = (id: string): LucideIcon => serviceIcons[id] ?? Store;

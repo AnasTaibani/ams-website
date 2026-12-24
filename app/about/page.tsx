@@ -37,7 +37,7 @@ export default function About() {
       <Section>
         <Container className="grid gap-12 md:grid-cols-[1fr_1.2fr]">
           <FadeUp>
-            <Kicker>Who we are</Kicker>
+            <Kicker>The Brand Architect</Kicker>
             <h2 className="text-[clamp(28px,8.6vw,34px)] font-bold leading-[1.04] sm:text-[48px]">Helping brands <span className="text-gradient">reconnect</span> with their customers.</h2>
           </FadeUp>
           <FadeUp delay={0.1} className="space-y-5 text-[18px] leading-relaxed text-mute">

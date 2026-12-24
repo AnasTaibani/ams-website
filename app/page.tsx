@@ -9,7 +9,7 @@ import Faq from "@/components/Faq";
 import Button from "@/components/Button";
 import { img, process, stats } from "@/lib/site";
 
-const keywords = ["Retail design", "Signages", "In-store branding", "Fixtures & fit-outs", "Visual branding", "Dealer meets", "BTL activations", "Rural marketing", "Exhibitions", "Promotional units", "Wall painting", "High-rise walls", "Digital wall print"];
+const keywords = ["Retail Branding", "In-store Branding", "Visual Merchandising", "Point-of-Sale", "Signages", "OOH Advertising", "High-Rise Wall Painting", "Corporate Events", "Dealer Meets", "Product Launches", "Trade Shows", "Exhibitions", "Rural Marketing", "Pan India Wall Painting", "Digital Wall Prints", "Rural Fairs", "Mobile Van Campaigns"];
 
 
 export default function Home() {
@@ -57,7 +57,7 @@ export default function Home() {
           <FadeUp className="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div>
               <Kicker>What we do</Kicker>
-              <h2 className="max-w-2xl text-[clamp(28px,8.6vw,34px)] font-bold leading-[1.04] sm:text-[52px]">Ten services. One team. Every touchpoint.</h2>
+              <h2 className="max-w-2xl text-[clamp(28px,8.6vw,34px)] font-bold leading-[1.04] sm:text-[52px]">Four core services. One team. Every touchpoint.</h2>
             </div>
             <Button href="/services/" variant="ghost">Explore services</Button>
           </FadeUp>
@@ -114,7 +114,7 @@ export default function Home() {
             <Kicker>The wall painting specialist</Kicker>
             <h2 className="text-[clamp(32px,10vw,38px)] font-extrabold leading-[1.02] sm:text-[64px]">When science <span className="text-gradient">fuses with art.</span></h2>
             <p className="mt-6 text-[17px] leading-relaxed text-mute">Stencils for accurate reproduction, strict colour combinations, exact wall sizes, geo-tags and a robust tracker: we brought process to one of India's oldest forms of advertising.</p>
-            <div className="mt-8"><Button href="/services/#wall-painting">Explore wall painting</Button></div>
+            <div className="mt-8"><Button href="/services/#rural-marketing">Explore rural marketing</Button></div>
           </FadeUp>
         </Container>
       </section>

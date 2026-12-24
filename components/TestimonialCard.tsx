@@ -19,15 +19,26 @@ function QuoteMark({ className = "" }: { className?: string }) {
  * One client testimonial, shown in full (never truncated).
  * `dark` gives the second card a deep-indigo treatment so the two read as distinct.
  */
-export default function TestimonialCard({ t, dark = false }: { t: Testimonial; dark?: boolean }) {
+export default function TestimonialCard({ t, dark = false, active = false }: { t: Testimonial; dark?: boolean; active?: boolean }) {
   return (
     <figure
       className={`group relative flex h-full flex-col overflow-hidden rounded-[28px] p-7 transition-[transform,box-shadow,border-color] duration-500 ease-[cubic-bezier(.22,1,.36,1)] hover:-translate-y-1.5 sm:p-10 ${
         dark
-          ? "on-dark border border-white/10 bg-gradient-to-br from-indigo via-[#251f55] to-navy shadow-[0_30px_70px_-35px_rgba(13,16,35,.9)] hover:shadow-[0_40px_80px_-35px_rgba(118,88,232,.65)]"
-          : "on-light border border-line bg-white shadow-[0_30px_70px_-40px_rgba(32,27,70,.45)] hover:border-violet/40 hover:shadow-[0_40px_80px_-38px_rgba(118,88,232,.55)]"
-      }`}
+          ? "on-dark border-[3px] border-indigo bg-gradient-to-b from-indigo via-[#231d52] to-navy shadow-[0_30px_70px_-35px_rgba(13,16,35,.9)] hover:shadow-[0_40px_80px_-35px_rgba(118,88,232,.65)]"
+          : "on-light border-[3px] border-white bg-gradient-to-b from-[#f7f3fe] via-[#f1ebfc] to-soft shadow-[0_30px_70px_-40px_rgba(32,27,70,.45)] hover:shadow-[0_40px_80px_-38px_rgba(118,88,232,.55)]"
+      } ${active ? (dark ? "-translate-y-1.5 ring-2 ring-lavender/60" : "-translate-y-1.5 ring-2 ring-violet/40") : ""}`}
     >
+      {/* fine woven grid texture, as in the reference */}
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0"
+        style={{
+          backgroundImage: `linear-gradient(to right, ${dark ? "rgba(210,138,245,.07)" : "rgba(118,88,232,.08)"} 1px, transparent 1px), linear-gradient(to bottom, ${dark ? "rgba(210,138,245,.07)" : "rgba(118,88,232,.08)"} 1px, transparent 1px)`,
+          backgroundSize: "6px 6px",
+          maskImage: "linear-gradient(to bottom, rgba(0,0,0,.9) 0%, rgba(0,0,0,.25) 45%, transparent 75%)",
+          WebkitMaskImage: "linear-gradient(to bottom, rgba(0,0,0,.9) 0%, rgba(0,0,0,.25) 45%, transparent 75%)",
+        }}
+      />
       {/* soft lavender glow, brightens on hover */}
       <span className={`pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full blur-3xl transition-opacity duration-700 ${dark ? "bg-violet/35 opacity-70 group-hover:opacity-100" : "bg-lavender/25 opacity-60 group-hover:opacity-100"}`} aria-hidden="true" />
 
@@ -45,7 +56,7 @@ export default function TestimonialCard({ t, dark = false }: { t: Testimonial; d
         <p className={`text-[16.5px] leading-[1.8] sm:text-[17.5px] ${dark ? "text-white/90" : "text-ink/85"}`}>{t.quote}</p>
       </blockquote>
 
-      <figcaption className="relative mt-9 flex items-center gap-4 border-t border-line pt-6">
+      <figcaption className={`relative mt-9 flex items-center gap-4 border-t pt-6 ${dark ? "border-white/10" : "border-violet/15"}`}>
         <span className="h-10 w-1 shrink-0 rounded-full bg-gradient-to-b from-lavender to-violet" aria-hidden="true" />
         <span>
           <span className="block text-[17px] font-bold tracking-[-0.01em] text-ink">{t.name}</span>
