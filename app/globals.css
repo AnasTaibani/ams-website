@@ -64,7 +64,12 @@ button, input, select, textarea { font: inherit; letter-spacing: inherit; }
 .on-dark .logo-plate { box-shadow: inset 0 0 0 1px rgba(255,255,255,.10), 0 10px 30px -14px rgba(118,88,232,.7); }
 @keyframes logo-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 .logo-in { animation: logo-in .7s cubic-bezier(.22,1,.36,1) .05s both; }
-@media (prefers-reduced-motion: reduce) { .logo-in { animation: none; } }
+/* Light sweep across the logo plate: once on load, again on hover */
+.logo-plate::before { content: ""; position: absolute; inset: 0; z-index: 0; background: radial-gradient(120% 140% at 0% 0%, rgba(255,255,255,.16), transparent 55%), linear-gradient(135deg, rgba(255,255,255,0) 0%, rgba(118,88,232,.35) 100%); pointer-events: none; }
+.logo-plate::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 45%; z-index: 1; background: linear-gradient(100deg, transparent, rgba(255,255,255,.28), transparent); transform: skewX(-18deg) translateX(0); pointer-events: none; animation: logo-sheen 1.4s cubic-bezier(.22,1,.36,1) .6s both; }
+.logo-plate:hover::after { animation: logo-sheen 1s cubic-bezier(.22,1,.36,1) both; }
+@keyframes logo-sheen { from { left: -60%; } to { left: 130%; } }
+@media (prefers-reduced-motion: reduce) { .logo-in, .logo-plate::after, .logo-plate:hover::after { animation: none; } .logo-plate::after { display: none; } }
 :focus-visible { outline: 3px solid var(--c-accent); outline-offset: 2px; }
 ::selection { background: #d28af5; color: #0d1023; }
 

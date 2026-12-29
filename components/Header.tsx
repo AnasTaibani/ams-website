@@ -45,7 +45,7 @@ export default function Header() {
     <header
       className={`on-light header-in sticky top-0 z-50 transition-[background-color,box-shadow,border-color] duration-500 ${open ? "border-b border-line bg-white" : scrolled ? "border-b border-line/80 bg-white/90 shadow-[0_8px_30px_-12px_rgba(13,16,35,.18)] backdrop-blur-xl" : "border-b border-line/60 bg-white"}`}
     >
-      <div className={`mx-auto flex max-w-[1240px] items-center gap-6 px-4 transition-[height] duration-500 sm:px-6 ${scrolled ? "h-16" : "h-20"}`}>
+      <div className={`mx-auto flex max-w-[1240px] items-center gap-6 px-4 transition-[height] duration-500 sm:px-6 ${scrolled ? "h-16" : "h-20 sm:h-24"}`}>
         <Logo compact={scrolled} animate className="relative z-10" />
 
         <nav aria-label="Main" className="ml-auto hidden items-center lg:flex" onMouseLeave={() => setHover(null)}>

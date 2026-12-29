@@ -13,7 +13,7 @@ export default function Logo({ compact = false, className = "", animate = false 
     <Link
       href="/"
       aria-label={`${company.name}, home`}
-      className={`logo-plate group inline-flex shrink-0 items-center justify-center rounded-[11px] bg-[#4322b4] transition-[height,padding,box-shadow,transform] duration-500 ease-[cubic-bezier(.22,1,.36,1)] hover:-translate-y-px ${compact ? "h-10 px-3.5" : "h-11 px-4 sm:h-12 sm:px-[18px]"} ${animate ? "logo-in" : ""} ${className}`}
+      className={`logo-plate group relative isolate inline-flex overflow-hidden shrink-0 items-center justify-center rounded-[14px] bg-[#4322b4] transition-[height,padding,box-shadow,transform] duration-500 ease-[cubic-bezier(.22,1,.36,1)] hover:-translate-y-px ${compact ? "h-12 px-4" : "h-14 px-5 sm:h-16 sm:px-6"} ${animate ? "logo-in" : ""} ${className}`}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
@@ -22,7 +22,7 @@ export default function Logo({ compact = false, className = "", animate = false 
         width={381}
         height={72}
         draggable={false}
-        className={`w-auto select-none transition-[height] duration-500 ease-[cubic-bezier(.22,1,.36,1)] ${compact ? "h-[22px]" : "h-[24px] sm:h-[26px]"}`}
+        className={`relative z-10 w-auto select-none transition-[height] duration-500 ease-[cubic-bezier(.22,1,.36,1)] ${compact ? "h-[28px]" : "h-[32px] sm:h-[38px]"}`}
       />
     </Link>
   );
