@@ -20,6 +20,7 @@ const manrope = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  verification: { google: "kTvMDpcPBjLJJgN6KV2JqfSAWhOGmS-KbK3crnrzGJY" },
   title: {
     default: "Alphabets Marketing Solutions | The Brand Architect",
     template: "%s | Alphabets Marketing Solutions",
