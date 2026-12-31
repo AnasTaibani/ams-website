@@ -11,10 +11,30 @@ import { img, process, stats } from "@/lib/site";
 
 const keywords = ["Retail Branding", "In-store Branding", "Visual Merchandising", "Point-of-Sale", "Signages", "OOH Advertising", "High-Rise Wall Painting", "Corporate Events", "Dealer Meets", "Product Launches", "Trade Shows", "Exhibitions", "Rural Marketing", "Pan India Wall Painting", "Digital Wall Prints", "Rural Fairs", "Mobile Van Campaigns"];
 
+// Tells Google the site's name (shown above the link in results) and who it belongs to
+const structuredData = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Alphabets Marketing Solutions",
+    alternateName: ["AMS", "Alphabets Marketing"],
+    url: "https://alphabetsms.com/",
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "Alphabets Marketing Solutions",
+    url: "https://alphabetsms.com/",
+    logo: "https://alphabetsms.com/brand/logo-square.png",
+    telephone: "+91-98202-32429",
+    email: "sajee@alphabetsms.com",
+  },
+];
 
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
       <Hero />
 
       {/* Clients */}
